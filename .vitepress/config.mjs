@@ -1,64 +1,116 @@
-import { defineConfig } from 'vitepress'
-const hostname = 'https://oopbuyspreadsheet-withqc.com'
-const siteName = "Oopbuy Spreadsheet with QC"
-const siteTitle = "Oopbuy Spreadsheet With QC 2027: QC Photo Guide & Checklist"
-const siteDescription = "Oopbuy spreadsheet with a QC photo guide for 2027: what to check on clothing, sneakers, bags and watches, a printable checklist and category shortcuts to start shopping."
+import { defineConfig } from "vitepress";
+import { siteName, domain, faq } from "./theme/site-data.js";
 
-// Canonical policy: root is "/", every other page has NO trailing slash
-// (matches cleanUrls output, sitemap entries and Cloudflare Pages serving).
+const title = "Kakobuy Spreadsheet With QC 2027: Outdoor & Travel";
+const description =
+  "Plan useful layers, pack for travel and review warehouse details with an independent Kakobuy field guide before browsing clothing and bag links.";
 function pagePath(relativePath) {
-  let p = relativePath
-  if (p.endsWith('index.md')) p = p.slice(0, -8)
-  else if (p.endsWith('.md')) p = p.slice(0, -3)
-  if (p.endsWith('/')) p = p.slice(0, -1)
-  return p ? '/' + p : '/'
+  return relativePath === "index.md"
+    ? "/"
+    : "/" + relativePath.replace(/(?:\/index)?\.md$/, "").replace(/\/$/, "");
 }
 
 export default defineConfig({
-  title: siteTitle,
+  title,
   titleTemplate: false,
-  description: siteDescription,
-  lang: 'en-US',
+  description,
+  lang: "en-US",
   cleanUrls: true,
-  srcExclude: ['README.md'],
+  lastUpdated: false,
+  srcExclude: ["README.md", "TODO.md", "plan.md"],
   head: [
-    ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
-    ['link', { rel: 'apple-touch-icon', href: '/favicon.png' }],
-    ['meta', { name: 'theme-color', content: '#3fb950' }],
-    ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:site_name', content: siteName }],
-    ['meta', { property: 'og:image', content: `${hostname}/favicon.png` }],
-    ['meta', { name: 'twitter:card', content: 'summary' }],
-  ],
-  transformHead({ pageData, title, description }) {
-    if (pageData.isNotFound || pageData.relativePath === '404.md') return []
-    const url = hostname + pagePath(pageData.relativePath)
-    const desc = pageData.frontmatter.description || description || siteDescription
-    return [
-      ['link', { rel: 'canonical', href: url }],
-      ['meta', { property: 'og:title', content: title }],
-      ['meta', { property: 'og:description', content: desc }],
-      ['meta', { property: 'og:url', content: url }],
-      ['meta', { name: 'twitter:title', content: title }],
-      ['meta', { name: 'twitter:description', content: desc }],
-    ]
-  },
-  themeConfig: {
-    logo: { src: '/favicon.png', alt: "Oopbuy Spreadsheet with QC logo" },
-    siteTitle: siteName,
-    nav: [
-      { text: "Home", link: "/" },
-      { text: "QC Guide", link: "/qc-guide" },
-      { text: "Checklist", link: "/qc-checklist" },
-      { text: "Sneakers", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
-      { text: "Hoodies", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
-      { text: "All Finds", link: "https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&utm_source=oopbuy_qc&utm_medium=referral&utm_campaign=nav", target: '_blank', rel: 'nofollow sponsored noopener noreferrer' },
-      { text: "Guide", link: "/guide" },
-      { text: "Discord", link: "https://discord.gg/jtc399kUQV", target: '_blank', rel: 'nofollow noopener noreferrer' },
-      { text: "Privacy", link: "/privacy-policy" }
+    ["link", { rel: "icon", type: "image/png", href: "/favicon.png" }],
+    ["link", { rel: "apple-touch-icon", href: "/favicon.png" }],
+    [
+      "link",
+      {
+        rel: "preload",
+        href: "/fonts/work-sans.ttf",
+        as: "font",
+        type: "font/ttf",
+        crossorigin: "",
+      },
     ],
-    sidebar: false,
-    outline: false,
+    ["meta", { name: "theme-color", content: "#173f35" }],
+    ["meta", { property: "og:site_name", content: siteName }],
+    ["meta", { property: "og:image", content: `${domain}/favicon.png` }],
+    [
+      "meta",
+      { property: "og:image:alt", content: `${siteName} field guide symbol` },
+    ],
+    ["meta", { name: "twitter:card", content: "summary" }],
+    ["meta", { name: "twitter:image", content: `${domain}/favicon.png` }],
+  ],
+  transformHead({ pageData, title: pageTitle, description: pageDescription }) {
+    if (pageData.isNotFound || pageData.relativePath === "404.md") {
+      return [["meta", { name: "robots", content: "noindex, follow" }]];
+    }
+    const path = pagePath(pageData.relativePath);
+    const url = domain + path;
+    const desc =
+      pageData.frontmatter.description || pageDescription || description;
+    const article = [
+      "layering-guide.md",
+      "packing-guide.md",
+      "arrival-checks.md",
+      "guide.md",
+    ].includes(pageData.relativePath);
+    const head = [
+      ["link", { rel: "canonical", href: url }],
+      [
+        "meta",
+        { property: "og:type", content: article ? "article" : "website" },
+      ],
+      ["meta", { property: "og:title", content: pageTitle }],
+      ["meta", { property: "og:description", content: desc }],
+      ["meta", { property: "og:url", content: url }],
+      ["meta", { name: "twitter:title", content: pageTitle }],
+      ["meta", { name: "twitter:description", content: desc }],
+    ];
+    const data =
+      path === "/"
+        ? {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faq.map(({ question, answer }) => ({
+              "@type": "Question",
+              name: question,
+              acceptedAnswer: { "@type": "Answer", text: answer },
+            })),
+          }
+        : {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: siteName,
+                item: domain + "/",
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: pageData.title,
+                item: url,
+              },
+            ],
+          };
+    head.push([
+      "script",
+      { type: "application/ld+json" },
+      JSON.stringify(data).replace(/</g, "\\u003c"),
+    ]);
+    return head;
   },
-  sitemap: { hostname },
-})
+  sitemap: { hostname: domain },
+  vite: {
+    server: {
+      host: "0.0.0.0",
+      port: 3000,
+      strictPort: true,
+      allowedHosts: true,
+    },
+  },
+  markdown: { anchor: { placement: "after" } },
+});

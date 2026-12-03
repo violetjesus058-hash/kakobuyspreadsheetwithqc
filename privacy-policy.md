@@ -1,48 +1,36 @@
 ---
-title: "Privacy Policy | Oopbuy Spreadsheet with QC"
-description: "Privacy Policy for Oopbuy Spreadsheet with QC, an independent navigation site."
-aside: false
+title: "Privacy Policy | Kakobuy Spreadsheet With QC"
+description: "How this independent Kakobuy field guide handles technical data, temporary checklist selections, external links and Discord community contact."
+titleTemplate: false
+section: Site information
 ---
+
 # Privacy Policy
 
-**Last updated: November 30, 2026**
+**Last updated: December 3, 2026**
 
-This Privacy Policy describes how **Oopbuy Spreadsheet with QC** ("we," "us," or "this site") at [oopbuyspreadsheet-withqc.com](https://oopbuyspreadsheet-withqc.com/) handles information. This site provides independent navigation links, category and brand shortcuts and general shopping guidance that lead to an external product directory.
+Kakobuy Spreadsheet With QC is an independent information and navigation website. We do not sell merchandise, create shopping-agent accounts, process purchases or access warehouse orders. This policy covers this website, not the external product directory, any shopping platform or Discord.
 
-## 1. Independent navigation site
+## Browsing this field guide
 
-This website is not a seller and does not operate any shopping agent or shipping platform. We do not sell physical products, process orders or payments, inspect or store goods, arrange logistics, issue refunds or provide after-sales support. Names of brands, platforms and products are used only as navigation labels and belong to their respective owners. They do not imply authorization, authenticity, quality assurance or endorsement.
+The website does not require an account and contains no checkout, order-upload form or payment form. The scenario buttons and review checklist operate in the current page. Checklist selections are temporary frontend state; this implementation does not send them to a server or store them in browser local storage. They do not approve, inspect or modify an actual order.
 
-This Policy covers this website only. External websites and apps have their own privacy policies. This includes our community Discord server, which is run on Discord's platform: anything you post there is visible to other members and is governed by Discord's terms and privacy policy. Never post passwords, payment details or your full address in any public channel.
+Hosting and security providers may receive ordinary technical request data, such as IP address, browser type, requested page, timestamp and error information. Such information may be used to deliver pages, protect the service and diagnose faults. Hosting-level analytics may be enabled by the hosting operator; this site's deployment source does not load advertising pixels or third-party analytics scripts. Fonts and editorial images are served as local site assets.
 
-## 2. Information we may collect
+## External links and attribution
 
-You can use this site without an account. If you contact us by email, we receive the information you choose to send.
+Product-directory links include a site identifier, referral medium and section campaign in `utm_*` parameters. These describe which site and section a click came from; we do not place names, email addresses or order numbers in those parameters. Product links open in a new tab with `nofollow sponsored noopener noreferrer`. The destination still receives the URL you open and ordinary technical request data, even when the browser does not send a referring-page header.
 
-Our hosting and security providers may automatically receive technical information such as IP address, browser and device type, referring URL, requested pages, timestamps and error logs. When you click an outbound link, the destination may receive the referring URL and any `utm_*` parameters present in the link, together with normal browser request data.
+Once you leave this site, the destination controls its own cookies, accounts and data collection. Read its current privacy policy before sharing personal information or paying. A directory link is not a guarantee about the destination or its products.
 
-At the time of this update, this site does not load advertising pixels or analytics tags. If that changes, this Policy will be updated.
+## Discord community contact
 
-## 3. How we use information
+The <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> is our contact entry point for product-finding, site feedback and after-sales discussion. Discord operates its own service and privacy rules. Public messages may be visible to other members.
 
-We use technical information to operate and secure the site, diagnose errors, prevent abuse and improve content and accessibility.
+Do not post passwords, payment details, full addresses, identity documents or complete private order records. Contact your shopping platform through its official order channel for account-specific support. This website and its community cannot access an agent account, issue a refund or decide a shipping claim.
 
-## 4. Sharing and external destinations
+## Your choices and privacy enquiries
 
-We may share limited technical information with providers that host, secure or maintain the site. We do not sell personal information. When you open an external destination, it independently controls its own data collection, cookies, accounts, payments, shipping and support. Review its privacy policy before submitting data or making a purchase.
+You may stop using the site, avoid external links and manage website permissions through your browser. For a privacy enquiry, use the community entry point to ask for a suitable private contact route without posting sensitive data publicly. The availability of access, correction or deletion rights depends on the applicable law and the data actually held. Requests about a third-party account belong with that provider.
 
-## 5. Retention and security
-
-We keep information only as long as needed for operation, security or legal purposes. The site uses HTTPS and a restrictive security-header configuration. No internet system is completely secure.
-
-## 6. Your choices
-
-Depending on applicable law you may request access to, correction of or deletion of information we hold about you. You can also manage cookies and local data through your browser settings. For privacy requests email **privacy@oopbuyspreadsheet-withqc.com** with the subject "Privacy Request".
-
-## 7. Children's privacy
-
-This site is intended for adults and does not knowingly collect personal information from children.
-
-## 8. Updates and contact
-
-We may update this Policy when the site or legal requirements change. The current version and date are posted on this page. Questions about an external order, payment, shipping or refund belong with the relevant third-party destination.
+No online service can guarantee complete security. We may revise this policy when the implementation or hosting setup changes; the date above identifies the current version.

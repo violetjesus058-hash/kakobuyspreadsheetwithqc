@@ -1,0 +1,11 @@
+{
+  "routes": [
+    { "path": "/", "title": "Kakobuy Field Guide" },
+    { "path": "/layering-guide", "title": "Layers & Weather" },
+    { "path": "/packing-guide", "title": "Pack & Carry" },
+    { "path": "/arrival-checks", "title": "Arrival Checks" },
+    { "path": "/guide", "title": "First Order" },
+    { "path": "/about", "title": "About" },
+    { "path": "/privacy-policy", "title": "Privacy Policy" }
+  ]
+}
