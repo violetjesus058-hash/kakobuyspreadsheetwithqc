@@ -1,7 +1,7 @@
 {
   "name": "kakobuyspreadsheetwithqc",
   "version": "1.0.0",
-  "description": "An independent English outdoor and travel field guide covering clothing layers, packing, warehouse checks and Kakobuy links.",
+  "description": "Independent Kakobuy spreadsheet navigation by category and budget, with product photos, QC reading guides and detail checklists.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",

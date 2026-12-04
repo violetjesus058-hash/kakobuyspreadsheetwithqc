@@ -1,10 +1,10 @@
 {
   "routes": [
-    { "path": "/", "title": "Kakobuy Field Guide" },
-    { "path": "/layering-guide", "title": "Layers & Weather" },
-    { "path": "/packing-guide", "title": "Pack & Carry" },
-    { "path": "/arrival-checks", "title": "Arrival Checks" },
-    { "path": "/guide", "title": "First Order" },
+    { "path": "/", "title": "Kakobuy Spreadsheet With QC" },
+    { "path": "/spreadsheet-guide", "title": "Spreadsheet Guide" },
+    { "path": "/qc-photo-guide", "title": "Read QC Photos" },
+    { "path": "/arrival-checks", "title": "Size and Defect Checks" },
+    { "path": "/guide", "title": "First Order Guide" },
     { "path": "/about", "title": "About" },
     { "path": "/privacy-policy", "title": "Privacy Policy" }
   ]

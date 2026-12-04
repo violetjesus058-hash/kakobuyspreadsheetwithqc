@@ -5,147 +5,51 @@ export const productRel = "nofollow sponsored noopener noreferrer";
 export const communityRel = "nofollow noopener noreferrer";
 
 export function productUrl(options = {}, campaign = "guide") {
-  const data = {
-    view: "styles",
-    platform: "kakobuy",
-    ...options,
-    sort: options.sort || "popular",
-  };
-  const order = [
-    "view",
-    "platform",
-    "category",
-    "price",
-    "season",
-    "use",
-    "brand",
-    "sort",
-    "page",
-    "limit",
-  ];
-  const query = order
-    .filter((key) => data[key])
-    .map(
-      (key) => `${key}=${encodeURIComponent(data[key]).replace(/%2C/g, ",")}`,
-    )
-    .join("&");
+  const data = { view: "styles", platform: "kakobuy", ...options, sort: options.sort || "popular" };
+  const order = ["view", "platform", "category", "price", "season", "use", "brand", "sort", "page", "limit"];
+  const query = order.filter((key) => data[key]).map((key) => `${key}=${encodeURIComponent(data[key]).replace(/%2C/g, ",")}`).join("&");
   return `https://productsite-8wf.pages.dev/?${query}&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=${encodeURIComponent(campaign)}`;
 }
 
-export const guides = [
-  {
-    path: "/layering-guide",
-    label: "Layers & weather",
-    tag: "Clothing",
-    title: "Build a useful layer system",
-    description:
-      "Understand base, middle and outer layers before choosing a jacket.",
-  },
-  {
-    path: "/packing-guide",
-    label: "Pack & carry",
-    tag: "Travel",
-    title: "Leave room for the journey",
-    description:
-      "Plan a compact wardrobe and check the bag, not just its capacity.",
-  },
-  {
-    path: "/arrival-checks",
-    label: "Arrival checks",
-    tag: "Warehouse",
-    title: "Look closely before forwarding",
-    description:
-      "Check visible details, request measurements and record concerns early.",
-  },
-  {
-    path: "/guide",
-    label: "Agent basics",
-    tag: "First order",
-    title: "Know the route your order takes",
-    description: "From the seller to a warehouse, then on to your destination.",
-  },
+export const categories = [
+  { id: "sneakers", label: "Sneakers & shoes", icon: "shoe", filter: "shoe", note: "Check the pair, size tag and sole." },
+  { id: "hoodies", label: "Hoodies & sweatshirts", icon: "hoodie", filter: "hoodies", note: "Compare chest, length and sleeve." },
+  { id: "tees", label: "T-shirts & tops", icon: "shirt", filter: "tees,shirts", note: "Look at fabric, print and seams." },
+  { id: "jackets", label: "Jackets & outerwear", icon: "jacket", filter: "jackets", note: "Review closures, lining and finish." },
+  { id: "pants", label: "Pants & shorts", icon: "ruler", filter: "pants,shorts", note: "Match the waist, rise and inseam." },
+  { id: "bags", label: "Bags", icon: "bag", filter: "bags", note: "Inspect straps, hardware and edges." },
+  { id: "accessories", label: "Accessories", icon: "search", filter: "accessories", note: "Request a closer look at small details." },
+  { id: "watches", label: "Watches", icon: "watch", filter: "watches", note: "Photos show finish, not timekeeping." },
 ];
 
-export const scenarios = [
-  {
-    id: "day-walk",
-    label: "A day outdoors",
-    kicker: "Short walks · changing conditions",
-    title: "Start with the forecast, not the label.",
-    text: "A local walk can involve warm climbs, breezy stops and a change of weather. Think about a comfortable next-to-skin layer, adjustable warmth and a suitable outer layer. Check the forecast and route before leaving; a jacket photograph is not a performance test.",
-    checks: [
-      "Allow room for a middle layer without restricting movement.",
-      "Look for usable hood, cuff and hem adjustments.",
-      "Do not treat an outdoor tag as a waterproof rating.",
-    ],
-    link: "/layering-guide",
-    linkLabel: "Read the layering guide",
-    options: { category: "jackets", use: "outdoor" },
-    productLabel: "Explore jacket styles",
-  },
-  {
-    id: "weekend",
-    label: "A weekend away",
-    kicker: "One bag · fewer duplicates",
-    title: "Give every piece more than one job.",
-    text: "Start with the activities you have planned, then choose clothes that work together. A light layer for the journey can also serve a cool evening. Keep one easy-to-reach place for the essentials and check the carrier’s current baggage rules against the packed bag.",
-    checks: [
-      "Use actual bag dimensions, including handles and bulges.",
-      "Choose layers that combine with the clothes you already own.",
-      "Leave room for an extra layer rather than filling every pocket.",
-    ],
-    link: "/packing-guide",
-    linkLabel: "Read the packing guide",
-    options: { category: "bags", use: "travel" },
-    productLabel: "Explore travel bag styles",
-  },
-  {
-    id: "cool-days",
-    label: "Cool-weather travel",
-    kicker: "Warmth · movement · pack space",
-    title: "Balance warmth with how you will move.",
-    text: "A sightseeing day alternates between walking, transport and standing still. Use removable layers to adapt instead of relying on one oversized coat. Seller descriptions, garment measurements and the intended conditions matter more than a winter category label.",
-    checks: [
-      "Compare garment measurements with a layer you already wear.",
-      "Keep an outer layer accessible rather than buried in the bag.",
-      "Check care and insulation claims with the seller.",
-    ],
-    link: "/layering-guide",
-    linkLabel: "Plan your clothing layers",
-    options: { category: "jackets,sweaters", season: "winter" },
-    productLabel: "Explore cool-weather layers",
-  },
+export const budgets = [
+  { value: "under-10", label: "Under $10", note: "Start small" },
+  { value: "under-20", label: "Under $20", note: "Keep the item price focused" },
+  { value: "20-30", label: "$20–$30", note: "Compare a little more" },
+  { value: "30-50", label: "$30–$50", note: "Look closely at the details" },
+];
+
+export const guides = [
+  { path: "/spreadsheet-guide", label: "Spreadsheet guide", tag: "Find products", title: "Make the spreadsheet work for you.", description: "Go from a category and budget to the right product, source link and variant." },
+  { path: "/qc-photo-guide", label: "Read QC photos", tag: "Photo references", title: "Look beyond the listing photo.", description: "Match the item and compare warehouse views before making a decision." },
+  { path: "/arrival-checks", label: "Size & defect checks", tag: "Check the details", title: "Know what to measure and flag.", description: "Turn a vague concern into a useful close-up, measurement or return request." },
+  { path: "/guide", label: "First-order guide", tag: "Agent basics", title: "Understand the two payment stages.", description: "Follow the order from seller to warehouse, then confirm the full parcel cost." },
+];
+
+export const qcChecks = [
+  "Match the source link, selected style, colour and size.",
+  "Inspect stitching, labels, prints and hardware in close-up.",
+  "Compare visible measurements with an item that fits you.",
+  "Check photo dates, buyer sizes and differences between batches.",
+  "Record flaws and confirm the current return deadline and fees.",
+  "Review your own order’s warehouse QC before international shipping.",
 ];
 
 export const faq = [
-  {
-    question: "Does ‘With QC’ mean every linked item has QC photos?",
-    answer:
-      "No. This site explains how to review warehouse photos when your shopping agent provides them. We do not host a verified QC gallery, and the linked collection currently has no usable QC-photo filter. Ask the agent what inspection photos are included before ordering.",
-  },
-  {
-    question: "Can a warehouse photo prove a jacket is waterproof?",
-    answer:
-      "No. Photos can help you check visible seams, zippers, labels and measurements. They cannot establish waterproofing, breathability, insulation, durability or authenticity. Obtain reliable specifications and testing evidence from the seller or manufacturer, especially for demanding conditions.",
-  },
-  {
-    question: "Why are the item and international shipping paid separately?",
-    answer:
-      "A shopping agent usually buys from the seller first, then receives the item at a warehouse. International forwarding is priced after the parcel and packing are known. Domestic delivery, service fees, payment charges, taxes and optional services may add further costs; review the current quote and terms.",
-  },
-  {
-    question: "What if the jacket or bag looks wrong at the warehouse?",
-    answer:
-      "Record the exact concern and ask for a clear close-up or measurement before authorising forwarding. Contact the agent through the official order channel promptly. Return eligibility, deadlines and fees depend on the seller and platform; community discussion does not extend those deadlines.",
-  },
-  {
-    question: "Can I combine clothes and a bag in one parcel?",
-    answer:
-      "Your agent may offer consolidation, subject to the destination and shipping line. Ask how the bag will be protected and how the final parcel dimensions affect the quote. Consolidation or compression is not guaranteed to reduce the total cost, and delicate items may need extra protection.",
-  },
-  {
-    question: "Where can I ask about finding products or an order problem?",
-    answer:
-      "Our Discord community is an entry point for product-finding and after-sales discussion. Do not post payment details, full addresses, passwords or private order records. Only the shopping platform and relevant seller or carrier can access your order and decide official refunds or claims.",
-  },
+  { question: "Where do I see the QC photos for a product?", answer: "Open the linked catalog, choose the matching item and check the corresponding product images and available QC references. If a catalog entry only shows listing photos, follow its buying link to check the agent’s available QC references. Match the original marketplace link and selected style. Coverage varies by item; never substitute unrelated photos when a reference is missing." },
+  { question: "Are existing QC photos the same as my own order’s photos?", answer: "No. Existing QC photos are references from previous warehouse orders. They can help you compare visible details before buying, but they do not show the item that will be sent to you. Review your own order’s warehouse photos and request any necessary close-ups or measurements before approving international shipping." },
+  { question: "Do QC photos guarantee authenticity or consistent quality?", answer: "No. Photos can help you inspect visible stitching, labels, colour, measurements and damage. Lighting, camera angle and different batches can affect comparisons. Images do not establish authenticity, material performance, seller reliability or the quality of a future order." },
+  { question: "Does the budget include international shipping?", answer: "No. Budget links filter the catalog’s displayed item prices in USD. Domestic delivery, agent services, payment fees, international shipping and taxes may be additional. Review the current listing and the final packed-parcel quote; prices and availability can change." },
+  { question: "What should I do if warehouse QC shows a problem?", answer: "Describe the specific issue and ask for a clear close-up or measurement through the agent’s official order channel. Check the seller’s current return eligibility, deadline and fees promptly, before authorising forwarding. A Discord conversation does not submit a return request or extend the deadline." },
+  { question: "Where can I get help finding products or discussing after-sales issues?", answer: "Join our Discord community for product-finding and after-sales discussion. Keep passwords, payment details, full addresses and private order records out of public messages. This independent site does not sell products or manage agent orders; official refunds, exchanges and claims must go through the relevant platform, seller or carrier." },
 ];

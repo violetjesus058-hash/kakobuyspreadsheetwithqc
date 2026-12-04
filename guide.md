@@ -1,50 +1,43 @@
 ---
-title: "Kakobuy Shopping-Agent Guide for Travel Buyers"
-description: "Understand the two-stage shopping-agent process, variable inspection and returns, full parcel costs, and truthful customs information."
+title: "First Order Guide | Kakobuy Spreadsheet With QC"
+description: "Start with a product and matching QC, understand item and forwarding costs, and make warehouse, return, and customs decisions for your first order."
 titleTemplate: false
 section: First order
+qcChecklist: true
 ---
 
-# Understand the shopping-agent journey
+# Plan your first order from product to parcel
 
-A shopping agent acts between you and a seller, arranging a purchase, receiving it at a warehouse and forwarding it internationally. Think of this as two decisions: buying the item, then approving and shipping what arrives. Two payment stages do not mean only two costs. Kakobuy Spreadsheet With QC is an independent navigation site; it does not take your payment, handle orders or provide official agent support.
+Begin with what you want to buy. Choose a catalog category and item budget, open a matching product, and review its corresponding QC images before following the purchase route. Kakobuy Spreadsheet With QC is an independent navigation hub, not the seller or agent. It does not take payment, inspect goods, or decide refunds.
 
-## Before paying: define the item and the budget
+## Start with one manageable product
 
-For ordinary outdoor walks and travel, begin with the use rather than a technical-looking listing. Compare garment measurements with something you own and check whether a bag's dimensions suit your journey. The [layering guide](/layering-guide) and [packing guide](/packing-guide) help turn those needs into specific questions.
+Browse <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=tees&price=under-20&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_guide" target="_blank" rel="nofollow sponsored noopener noreferrer">tees under $20</a> or <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=bags&price=20-30&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_guide" target="_blank" rel="nofollow sponsored noopener noreferrer">bags in the $20–$30 range</a>, then inspect a product's details and QC. These are item USD filters, excluding shipping and taxes. “Popular” means curated browsing order, not verified sales ranking.
 
-Read the agent's current fee, storage, inspection and return terms, along with the seller's conditions. Save the selected option and listing details. The FTC recommends comparing total cost and checking return policies before buying. It also warns that HTTPS encryption does not prove a seller is legitimate. This guide does not verify any platform's safety or guarantee a remedy if an order goes wrong.
+Save the exact product link, seller, variant, size, and date. Compare these with the QC reference, including its date where available. Similar appearance is not enough: a different size, seller, or production batch can change the result. The [spreadsheet guide](/spreadsheet-guide) explains how to narrow a shortlist without losing those distinctions.
 
-## Stage one: purchase and warehouse arrival
+## Understand what the first payment covers
 
-The first stage commonly covers the item and domestic shipping to the warehouse, with any applicable service or transaction charges. Confirm the actual breakdown before submitting payment. Keep your receipt, order reference and messages, particularly any agreement about sizing, included accessories or a requested check.
+A shopping agent purchases from the seller, receives the item at a warehouse, and later forwards an approved parcel. The initial stage covers the item and domestic shipping, plus any applicable service or transaction charges. Confirm the actual breakdown before paying. Two main payment stages do not mean there are only two costs.
 
-Orders may reach the warehouse at different times. Check storage limits and fees while waiting. Allow for seller processing, inspection decisions and international transit; a trip departure date is not a delivery guarantee.
+Check current official purchasing, storage, inspection, and return terms. Save receipts and any agreement about measurements or included accessories. Do not count an unverified coupon, assume free inspection services, or treat an estimated arrival date as a delivery promise.
 
-## Use inspection to make a decision
+## Review your own warehouse QC
 
-Warehouse quality-check, or QC, photos can help identify visible discrepancies. The number of images, angles, measurement options, fees and inspection scope vary. Do not assume photographs are free or that the warehouse has tested every fastening. Ask about a specific uncertainty while the item is still there.
+The product's pre-purchase QC images are past-order references. They help you decide what to ask but do not guarantee the next batch or authenticate the item. Your own-order warehouse QC follows purchase and shows what was received for your order. Compare it with your saved option before approving dispatch.
 
-Use the [arrival checks](/arrival-checks) to inspect jacket details and bag measurements. Photos cannot prove waterproofness, insulation, load rating or authenticity. If something differs from the order, record it and contact the agent promptly. Returns and exchanges depend on seller eligibility, timing and the agent's procedures; return shipping or other fees may apply. Confirm the decision deadline before approving international dispatch.
+Check labels, stitching, hardware, overall shape, and relevant measurements. Lighting can shift color, while ruler perspective can distort size. If a tee's fit is uncertain, request flat armpit-to-armpit width with the ruler's zero and endpoint visible. Confirm availability and charges rather than asking vaguely whether it looks good. Use the [QC photo guide](/qc-photo-guide) and [size and defect checks](/arrival-checks) for specific examples.
 
-## Stage two: choose and pay for forwarding
+If a material discrepancy appears, contact the current official order channel promptly. Verify return eligibility, the deadline and what starts it, and return shipping or service fees. Do not wait for community agreement or assume an exchange will be free.
 
-Once you accept the items, review the available shipping services and the final parcel quote. Confirm destination coverage, restricted contents, tracking, estimated transit and any insurance or claim exclusions. Actual weight is the scale reading, while volumetric weight reflects package size. DHL's explainer illustrates charging the higher figure, but your chosen line's divisor and rounding must be checked directly.
+## Compare forwarding estimates, then the packed quote
 
-Budget beyond the headline postage. Depending on the order, costs can include extra photos, storage, repacking, optional insurance, currency conversion or transaction fees, import taxes and clearance charges. Consolidation or reduced packaging may change the total but does not guarantee savings. Ask which charges are included and which could be collected later.
+International forwarding is a separate decision. Compare available estimates, destination coverage, transit expectations, tracking, restrictions, and any insurance exclusions. The final quote depends on packed dimensions and weight; the chosen line's billable-weight method and rounding need verification. Removing packaging or consolidating items may change the cost, but savings are not guaranteed.
 
-## Give truthful customs information
+Budget for possible storage, extra photos, repacking, currency conversion, import taxes, and clearance charges where applicable. Ask what is included and what could be collected later. Approve the parcel only after the item and shipping decisions both make sense.
 
-Use accurate item descriptions, quantities and values supported by purchase records. Do not adopt a generic declaration amount per kilogram or describe purchases as gifts to reduce charges. Check the destination customs authority's current requirements and ask the agent to correct inaccurate information before shipment.
+## Keep declarations and support channels clear
 
-As a US example, CBP's internet-purchases guidance explains importer responsibility and warns against misleading descriptions or values. That is not a worldwide customs rulebook. Tax thresholds, prohibited goods and clearance arrangements vary and change; verify the rules for your destination rather than relying on an old community post.
+Provide accurate descriptions, quantities, and values supported by purchase records. Check current destination rules; there is no universal exemption or declaration amount per kilogram.
 
-## Keep offers and community advice in perspective
-
-If a coupon is offered, confirm its current official terms, eligible services, minimum spend and expiry before counting it in your budget. This site promises no coupon amount or bonus. You can compare experiences in the <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a>, but it is not official support. Send payment, order, return and claim questions directly to the agent, and keep personal order details out of public channels.
-
-## Further reading
-
-- <a href="https://consumer.ftc.gov/articles/online-shopping" target="_blank" rel="noopener noreferrer">FTC: Total cost, returns and shopping records</a>
-- <a href="https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/how-to-calculate-dhl-volumetric-weight" target="_blank" rel="noopener noreferrer">DHL Singapore: Understanding volumetric weight</a>
-- <a href="https://www.cbp.gov/trade/basic-import-export/internet-purchases" target="_blank" rel="noopener noreferrer">US CBP: Responsibilities when importing internet purchases</a>
+The <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> is for product finding and after-sales discussion, not official claims or refunds. Keep sensitive order data out of public posts. Use the official order channel for action, and the shared QC detail checklist below for your final review.

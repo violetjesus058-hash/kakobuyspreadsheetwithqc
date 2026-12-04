@@ -1,32 +1,32 @@
 ---
-title: "About | Kakobuy Spreadsheet With QC Field Guide"
-description: "An independent outdoor and travel guide explaining clothing layers, practical packing, warehouse checks and Kakobuy navigation links."
+title: "About | Kakobuy Spreadsheet With QC"
+description: "Learn how this independent Kakobuy product hub connects category and budget navigation with product images, QC references and practical buying guides."
 titleTemplate: false
 section: Site information
 ---
 
-# A field guide, not a storefront
+# Product navigation, with a closer look
 
-Kakobuy Spreadsheet With QC helps new shopping-agent users connect a practical travel plan with a more informed item search. We focus on everyday outdoor clothing, compact packing and useful questions to ask before international forwarding.
+Kakobuy Spreadsheet With QC helps you find products by category and item budget, then understand the details worth checking before buying or forwarding. We are an independent navigation and information site, not the official Kakobuy website, a seller or an inspection service.
 
-## What you will find here
+## Find a product before reading a long guide
 
-Our [layering guide](/layering-guide) explains the different jobs of clothing layers. The [packing guide](/packing-guide) considers bag dimensions, wardrobe duplication and the separate problem of warehouse parcel packing. [Arrival checks](/arrival-checks) help you describe visible concerns and request measurements. The [first-order guide](/guide) explains where costs and decisions arise in the agent process.
+Our homepage puts categories and budget entries first. They open the linked ProductSite catalog with Kakobuy selected as the buying platform. The [spreadsheet guide](/spreadsheet-guide) explains how to match a product, source link and style. The [QC photo guide](/qc-photo-guide) explains how to compare useful photo references without mistaking them for a guarantee.
 
-The pages are educational, not hands-on product reviews. We do not test the linked merchandise, inspect supplier stock or maintain a live QC-photo database. The outdoor scenes and equipment images are illustrative AI-generated editorial assets, not photos of a listing or a warehouse order.
+For more specific questions, [size and defect checks](/arrival-checks) covers measurements, close-ups and recording a concern. The [first-order guide](/guide) explains the item stage, warehouse review and international forwarding costs. Each guide includes a temporary QC reading checklist.
 
-## What ‘With QC’ means here
+## Product images and QC references
 
-The name reflects guidance about quality-check photos when an agent offers them. It does not mean every external listing has QC photos. Photos can help with visible details but do not prove waterproofing, breathability, insulation, durability, authenticity or suitability for hazardous conditions.
+Images identified as catalog photos come from the supplied product catalog and its linked image sources. They are not images we generated, and they are not automatically warehouse inspection evidence. Where the provenance of a photo does not establish a warehouse order, we label it as a catalog image rather than claiming it is QC. An additional angle can help explain what to inspect, but a photography style alone does not prove its origin.
 
-This is not a source for safety-critical equipment. Seek reliable specifications, relevant certification and qualified advice when a failure could cause harm. Do not rely on the appearance of an item or a directory category tag.
+Corresponding QC references should be checked against the original marketplace product link, selected variant and available order details. Existing QC photos can help before purchase; your own order's warehouse photos still need to be reviewed after arrival. Coverage and available views vary by product. Photos do not establish authenticity, material performance, seller reliability or future-batch consistency. This site does not maintain its own searchable warehouse-photo database or perform product tests.
 
-## How the navigation links work
+## How our external links work
 
-Product links open a third-party directory with `platform=kakobuy`. That selection changes buying-link destinations; it does not make a different set of products available. Category and use filters narrow browsing according to the directory's data, including inferred tags. They are not verified performance specifications.
+Category and budget links use the destination's supported filter parameters. Selecting Kakobuy changes the buying links, not the underlying collection. The default curated order is not a sales ranking. Budget entries refer to displayed item prices in USD, excluding possible domestic delivery, service charges, international shipping and taxes.
 
-Links include referral attribution and sponsored/nofollow relationship attributes. No link here establishes an official partnership, brand authorization, stock guarantee or promised discount. Item prices and service terms may change, and total costs can include domestic delivery, international shipping, fees and taxes.
+Product links include referral attribution and sponsored/nofollow link attributes. They open in a new tab. A link is not an official partnership, brand authorization, promised discount or stock guarantee. Confirm the current source listing and agent terms before paying, especially when a product link redirects to a replacement listing.
 
-## Community and official support
+## Community and official order support
 
-Use our <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> for product-finding, site feedback or after-sales discussion. We do not sell products, process payments, manage logistics or control returns. We cannot see your agent orders. Use the platform's official channels for order decisions, refunds or claims, and keep sensitive information out of public messages.
+Our <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> is an entry point for finding products, site feedback and after-sales discussion. We cannot access agent accounts, process a refund or extend a return deadline. Use the relevant platform's official order channel for account-specific requests, returns and claims. Keep passwords, payment details, identity documents and full private order records out of public messages.

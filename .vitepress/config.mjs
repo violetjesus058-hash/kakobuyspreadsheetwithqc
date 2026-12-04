@@ -1,9 +1,9 @@
 import { defineConfig } from "vitepress";
 import { siteName, domain, faq } from "./theme/site-data.js";
 
-const title = "Kakobuy Spreadsheet With QC 2027: Outdoor & Travel";
+const title = "Kakobuy Spreadsheet With QC 2027 — Finds & Photos";
 const description =
-  "Plan useful layers, pack for travel and review warehouse details with an independent Kakobuy field guide before browsing clothing and bag links.";
+  "Browse Kakobuy finds by category and budget, view corresponding product QC photos, and use practical size and detail checks before you buy or ship.";
 function pagePath(relativePath) {
   return relativePath === "index.md"
     ? "/"
@@ -31,12 +31,12 @@ export default defineConfig({
         crossorigin: "",
       },
     ],
-    ["meta", { name: "theme-color", content: "#173f35" }],
+    ["meta", { name: "theme-color", content: "#1B4332" }],
     ["meta", { property: "og:site_name", content: siteName }],
     ["meta", { property: "og:image", content: `${domain}/favicon.png` }],
     [
       "meta",
-      { property: "og:image:alt", content: `${siteName} field guide symbol` },
+      { property: "og:image:alt", content: `${siteName} product and QC catalog symbol` },
     ],
     ["meta", { name: "twitter:card", content: "summary" }],
     ["meta", { name: "twitter:image", content: `${domain}/favicon.png` }],
@@ -50,8 +50,8 @@ export default defineConfig({
     const desc =
       pageData.frontmatter.description || pageDescription || description;
     const article = [
-      "layering-guide.md",
-      "packing-guide.md",
+      "spreadsheet-guide.md",
+      "qc-photo-guide.md",
       "arrival-checks.md",
       "guide.md",
     ].includes(pageData.relativePath);

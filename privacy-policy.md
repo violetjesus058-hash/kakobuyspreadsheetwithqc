@@ -1,21 +1,21 @@
 ---
 title: "Privacy Policy | Kakobuy Spreadsheet With QC"
-description: "How this independent Kakobuy field guide handles technical data, temporary checklist selections, external links and Discord community contact."
+description: "How this independent Kakobuy product hub handles technical data, category and budget selections, temporary QC checklists and external community links."
 titleTemplate: false
 section: Site information
 ---
 
 # Privacy Policy
 
-**Last updated: December 3, 2026**
+**Last updated: December 4, 2026**
 
 Kakobuy Spreadsheet With QC is an independent information and navigation website. We do not sell merchandise, create shopping-agent accounts, process purchases or access warehouse orders. This policy covers this website, not the external product directory, any shopping platform or Discord.
 
-## Browsing this field guide
+## Browsing this product hub
 
-The website does not require an account and contains no checkout, order-upload form or payment form. The scenario buttons and review checklist operate in the current page. Checklist selections are temporary frontend state; this implementation does not send them to a server or store them in browser local storage. They do not approve, inspect or modify an actual order.
+The website does not require an account and contains no checkout, order-upload form or payment form. Category and budget selections build a link to the external catalog; the choices appear in that destination URL. Review checklists operate in the current page. Checklist selections are temporary frontend state; this implementation does not send them to a server or store them in browser local storage. They do not approve, inspect or modify an actual order.
 
-Hosting and security providers may receive ordinary technical request data, such as IP address, browser type, requested page, timestamp and error information. Such information may be used to deliver pages, protect the service and diagnose faults. Hosting-level analytics may be enabled by the hosting operator; this site's deployment source does not load advertising pixels or third-party analytics scripts. Fonts and editorial images are served as local site assets.
+Hosting and security providers may receive ordinary technical request data, such as IP address, browser type, requested page, timestamp and error information. Such information may be used to deliver pages, protect the service and diagnose faults. Hosting-level analytics may be enabled by the hosting operator; this site's deployment source does not load advertising pixels or third-party analytics scripts. Fonts and displayed product images are served as local site assets.
 
 ## External links and attribution
 

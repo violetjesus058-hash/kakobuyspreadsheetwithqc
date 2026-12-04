@@ -1,44 +1,41 @@
 ---
-title: "Kakobuy Arrival Checks for Jackets and Bags"
-description: "Inspect jacket details and bag measurements, record problems promptly, and understand what warehouse photos cannot establish."
+title: "Size & Defect Checks | Kakobuy Spreadsheet With QC"
+description: "Compare your warehouse item with the ordered variant, request exact measurements, document visible defects, and verify return deadlines and fees."
 titleTemplate: false
-section: Warehouse review
+section: Size and defect checks
+qcChecklist: true
 ---
 
-# Check jackets and bags before the next step
+# Check size and defects before forwarding
 
-An inspection is most useful while you still have choices. At the agent warehouse, review the photographs supplied for your own order before authorizing international shipping. When the parcel reaches you, inspect it promptly rather than putting it away until a trip. Warehouse and delivered-item procedures can differ, so confirm the applicable return or claim deadline and what event starts it. Do not assume arrival at your home resets a seller's return window.
+Product discovery and inspection are separate decisions. Start in a category and budget, open a matching product, and review its corresponding QC images before buying. For example, compare <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=pants&price=20-30&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_arrival_checks" target="_blank" rel="nofollow sponsored noopener noreferrer">pants in the $20–$30 item range</a>. That USD filter excludes shipping and taxes, and “popular” is curated order rather than a sales ranking. Past-order references inform your choice; your own-order warehouse QC supports the later forwarding decision.
 
-## Keep the order details beside the item
+## Confirm the ordered item before judging fit
 
-Save the listing, selected size and colour, stated measurements, receipts and relevant messages. The FTC recommends keeping purchase records and communications, and reading return policies. Its guidance is useful here, but US legal deadlines should not be treated as worldwide rules. Follow the applicable policy and local consumer guidance for your purchase.
+Keep the exact product link, seller, selected variant, size, listing measurements, and order date beside your warehouse photos. Compare any reference date too. A matching catalog image does not prove that the delivered item has the same specifications, especially across different batches.
 
-Compare what was promised with what you received. “The sleeve measures shorter than the listed measurement” is more useful than “the jacket feels wrong.” Note how each measurement was taken, including whether the garment was laid flat. Ask for a clearer angle or a specific measurement if warehouse pictures leave a material question unanswered; availability and charges depend on the service.
+Read the size label, but do not stop there. A medium from one seller need not fit like another seller's medium. Compare actual measurements with an item you own that fits well. If the wrong color or size arrived, document that discrepancy separately from a subjective preference about fit.
 
-## Inspect jacket closures and finishing
+## Request measurements with clear endpoints
 
-At home, move the main zipper gently through its normal range. Look for missing or uneven teeth, a slider that separates the chain, or fabric repeatedly catching behind it. Check pocket zips as well. Do not force a stuck closure; record the problem while it is visible. A static warehouse photograph can show a damaged tooth but cannot establish smooth operation.
+For a tee or hoodie, ask for flat chest width from armpit seam to armpit seam and body length from the stated shoulder point to the hem. For pants, specify relaxed waistband width, rise, and inseam as needed. Say whether elastic should remain unstretched; a stretched waistband is not comparable to a relaxed measurement.
 
-Open and close cuff adjustments without pulling hard. Check that both cuffs have the expected fastening and usable adjustment. Try the hood with the layers you intend to wear: it should not obscure your normal view or pull uncomfortably when you turn your head. Photograph missing toggles, uneven attachment or a visibly damaged drawcord channel.
+For a bag, request usable compartment dimensions if a particular device must fit. “Will it hold a laptop?” is less precise than asking for the opening width and interior height against your device's measurements. For footwear, ask which measurement method is available rather than treating an exterior sole length as internal fit.
 
-Look inside the jacket at seams, lining joins and stress points around pockets. Separate a loose thread end from an opening seam, and record skipped stitches or detached lining before cutting anything. If seam tape is claimed, request or take clear interior photographs. REI identifies seam taping, zipper protection, ventilation and hood design as relevant rainwear features, but their appearance alone does not prove performance.
+Require visible ruler endpoints, flat positioning, and a camera square to the measurement plane. Perspective, folded fabric, and a hidden zero mark can make a precise-looking number unreliable. Verify availability and any measurement fee through the official order channel.
 
-## Check bag straps, pockets and measurements
+## Separate cosmetic details from functional concerns
 
-Inspect strap attachment points and the stitching around handles. Adjust straps and buckles gently, and confirm that the intended pockets and compartments are present. Open each zip and check for lining caught in the mechanism. Avoid a heavy-load test that could worsen a defect or affect return eligibility.
+Review overall symmetry, labels, stitching, and hardware in clear lighting. A shadow can resemble a stain; glare can conceal a scratch. Ask for another angle when the image cannot distinguish the two. The [QC photo guide](/qc-photo-guide) explains these limits.
 
-Measure the external bag and the compartments that matter to you. For a laptop sleeve, compare usable opening and interior dimensions with your device, not just a claimed screen size. Try the bag with a modest everyday load to assess comfort, without treating that as proof of a load rating. REI explains that backpack fit depends on torso length, not simply overall height; the [packing guide](/packing-guide) covers fit and travel allowances.
+Record an opening seam, skipped stitches at a strap attachment, missing zipper teeth, or a bent buckle clearly. A loose thread tail is different from failed stitching. A static image cannot prove that a zip runs smoothly, a watch keeps time, or a fabric performs as claimed. Neat finishing and familiar labels do not guarantee authenticity. Batch inconsistency also means a good reference does not guarantee your unit.
 
-## Record the issue before changing the item
+## Report the discrepancy while options remain
 
-Take an overall photograph, a close-up and, where useful, a measurement photo or short video. Keep parcel labels and packaging if the claim procedure requires them. Send a concise message through the agent's order-support channel with the order reference, the discrepancy and your requested resolution. Save the response and confirm any next deadline. Do not wait for a community opinion before reporting a time-sensitive issue.
+Save an overall photograph, a close-up, and a measurement image when relevant. Send a concise message in the current official order channel: identify the item, state the promised detail, show the difference, and request a specific resolution. Verify return eligibility, the exact deadline and its starting event, and any return shipping or service fees. Do not assume home delivery restarts a seller's window.
 
-Avoid washing, repairing, removing labels or testing with water before clarifying return conditions. Photos cannot establish waterproofness, insulation performance, load rating or authenticity. REI also notes that coated pack fabric does not prevent every leak through seams or zippers. For performance-dependent purchases, seek reliable specifications and appropriate evidence rather than inferring protection from neat finishing.
+## Inspect again on delivery
 
-Use the [layering guide](/layering-guide) for everyday fit combinations and the [shopping-agent guide](/guide) for the warehouse-to-shipping decision. This independent site does not perform your inspection or decide your refund.
+Keep packaging and labels until you understand the claim procedure. Photograph damage before washing, repairing, or removing tags. Test closures gently, without forcing a fault or using a destructive test. Report new problems promptly through the appropriate official channel.
 
-## Further reading
-
-- <a href="https://www.rei.com/learn/expert-advice/rainwear.html" target="_blank" rel="noopener noreferrer">REI: Rainwear construction and performance terminology</a>
-- <a href="https://www.rei.com/learn/expert-advice/backpack.html" target="_blank" rel="noopener noreferrer">REI: Backpack fit and weather protection</a>
-- <a href="https://consumer.ftc.gov/articles/online-shopping" target="_blank" rel="noopener noreferrer">FTC: Online shopping records and return-policy checks</a>
+Before forwarding, compare shipping estimates with the quote based on packed dimensions and weight; item and domestic shipping are only the first costs. Use accurate declarations and current local import rules. Follow the [first-order guide](/guide) and the shared QC detail checklist below for the final review.

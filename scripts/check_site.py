@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the built field guide without a browser or third-party packages."""
+"""Check the built product and QC hub without a browser or third-party packages."""
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, parse_qs, parse_qsl, unquote
@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / '.vitepress' / 'dist'
 ORIGIN = 'https://kakobuyspreadsheetwithqc.com'
 SITE_NAME = 'Kakobuy Spreadsheet With QC'
-ROUTES = ['/', '/layering-guide', '/packing-guide', '/arrival-checks', '/guide', '/about', '/privacy-policy']
+ROUTES = ['/', '/spreadsheet-guide', '/qc-photo-guide', '/arrival-checks', '/guide', '/about', '/privacy-policy']
 ORDER = ['view', 'platform', 'category', 'price', 'season', 'use', 'brand', 'sort', 'page', 'limit', 'utm_source', 'utm_medium', 'utm_campaign']
 CATEGORIES = {'clothing', 'hoodies', 'tees', 'shirts', 'jackets', 'sweaters', 'pants', 'shorts', 'shoe', 'sneakers', 'bags', 'accessories', 'watches', 'long-sleeve', 'lego'}
 USES = {'everyday', 'streetwear', 'school', 'travel', 'gym', 'running', 'outdoor', 'workwear', 'all'}
@@ -164,7 +164,9 @@ faq_ld = [s for s in pages['/'].scripts if s.get('@type') == 'FAQPage']
 assert len(faq_ld) == 1 and len(faq_ld[0]['mainEntity']) == 6, 'FAQ schema'
 assert pages['/'].summary == [x['name'] for x in faq_ld[0]['mainEntity']], 'FAQ question mismatch'
 assert pages['/'].answers == [normal(x['acceptedAnswer']['text']) for x in faq_ld[0]['mainEntity']], 'FAQ answer mismatch'
-assert pages['/'].checkboxes == 5, 'checklist'
+assert pages['/'].checkboxes == 6, 'homepage checklist'
+for route in ['/spreadsheet-guide', '/qc-photo-guide', '/arrival-checks', '/guide']:
+    assert pages[route].checkboxes == 6, (route, 'article checklist')
 sitemap = ET.fromstring((DIST / 'sitemap.xml').read_text())
 locations = [x.text for x in sitemap.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert set(locations) == {ORIGIN + r for r in ROUTES}, locations
@@ -176,4 +178,14 @@ for html in DIST.glob('*.html'):
     assert 'utm_source=oopbuy_qc' not in text, (html.name, 'old UTM')
     assert not re.search('[\u4e00-\u9fff]', text), (html.name, 'non-English content')
 assert Page((DIST / '404.html').read_text()).metas.get('robots') == 'noindex, follow', '404 robots'
-print(f'COMPLETE: {len(pages)} routes; {product_count} compliant product anchors; 6 matching FAQs; 5 checklist inputs.')
+print(f'COMPLETE: {len(pages)} routes; {product_count} compliant product anchors; 6 matching FAQs; 6 checklist inputs on home and each guide.')
+
+# The reorientation must be visible in the built page, not only metadata.
+home = (DIST / 'index.html').read_text()
+assert home.index('id="categories"') < home.index('id="budget"') < home.index('id="qc-workflow"') < home.index('id="qc-checklist"')
+assert 'id="categories"' in home and 'id="budget"' in home
+assert home.count('class="category-entry"') == 8, 'category entries'
+assert 'forest-trail' not in home and 'packing-kit' not in home, 'old imagery'
+assert 'no usable QC-photo filter' not in home, 'stale QC claim'
+assert not (DIST / 'layering-guide.html').exists() and not (DIST / 'packing-guide.html').exists(), 'old pages remain'
+print('Product-first sections, 8 category entries, article checklists and old-theme removal: PASS')
