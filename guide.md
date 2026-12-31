@@ -12,7 +12,7 @@ Begin with what you want to buy. Choose a catalog category and item budget, open
 
 ## Start with one manageable product
 
-Browse <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=tees&price=under-20&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_guide" target="_blank" rel="nofollow sponsored noopener noreferrer">tees under $20</a> or <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=bags&price=20-30&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_guide" target="_blank" rel="nofollow sponsored noopener noreferrer">bags in the $20–$30 range</a>, then inspect a product's details and QC. These are item USD filters, excluding shipping and taxes. “Popular” means curated browsing order, not verified sales ranking.
+Browse [tees under $20](/catalogue?category=tees&budget=under-20) or [bags in the $20–$30 range](/catalogue?category=bags&budget=20-30), then open a style's product file and inspect the supplied QC here. These filters use approximate source USD item prices, excluding shipping and taxes. Source order is not a sales ranking. A filter combination can be empty in this preview; clear one filter to continue.
 
 Save the exact product link, seller, variant, size, and date. Compare these with the QC reference, including its date where available. Similar appearance is not enough: a different size, seller, or production batch can change the result. The [spreadsheet guide](/spreadsheet-guide) explains how to narrow a shortlist without losing those distinctions.
 

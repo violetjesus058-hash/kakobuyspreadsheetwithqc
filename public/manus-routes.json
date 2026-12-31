@@ -1,11 +1,136 @@
 {
   "routes": [
-    { "path": "/", "title": "Kakobuy Spreadsheet With QC" },
-    { "path": "/spreadsheet-guide", "title": "Spreadsheet Guide" },
-    { "path": "/qc-photo-guide", "title": "Read QC Photos" },
-    { "path": "/arrival-checks", "title": "Size and Defect Checks" },
-    { "path": "/guide", "title": "First Order Guide" },
-    { "path": "/about", "title": "About" },
-    { "path": "/privacy-policy", "title": "Privacy Policy" }
+    {
+      "path": "/",
+      "title": "Kakobuy Spreadsheet With QC"
+    },
+    {
+      "path": "/spreadsheet-guide",
+      "title": "Spreadsheet guide"
+    },
+    {
+      "path": "/qc-photo-guide",
+      "title": "Read QC photos"
+    },
+    {
+      "path": "/arrival-checks",
+      "title": "Size & defect checks"
+    },
+    {
+      "path": "/guide",
+      "title": "First-order guide"
+    },
+    {
+      "path": "/about",
+      "title": "About & contact"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy policy"
+    },
+    {
+      "path": "/catalogue",
+      "title": "Product catalogue"
+    },
+    {
+      "path": "/new-arrivals",
+      "title": "Catalogue updates"
+    },
+    {
+      "path": "/items/7874002343",
+      "title": "LV Sweater"
+    },
+    {
+      "path": "/items/7877032318",
+      "title": "Ralph Lauren Sweater"
+    },
+    {
+      "path": "/items/7873966855",
+      "title": "Ralph Lauren Hoodie"
+    },
+    {
+      "path": "/items/7876978908",
+      "title": "Ralph Lauren Hoodie"
+    },
+    {
+      "path": "/items/7874029903",
+      "title": "Essentials ZIP Hoodie"
+    },
+    {
+      "path": "/items/7873951353",
+      "title": "CDG Tracksuit"
+    },
+    {
+      "path": "/items/7874051689",
+      "title": "Nike AF1 Low '07 Shoes"
+    },
+    {
+      "path": "/items/7874035997",
+      "title": "Dior B30 Shoes"
+    },
+    {
+      "path": "/items/7873939039",
+      "title": "PURPLE Jeans"
+    },
+    {
+      "path": "/items/7877032424",
+      "title": "LV Jeans"
+    },
+    {
+      "path": "/items/7873945389",
+      "title": "LV Belt"
+    },
+    {
+      "path": "/items/7876957578",
+      "title": "Burberry Belt"
+    },
+    {
+      "path": "/items/7874051871",
+      "title": "Nike Underwear"
+    },
+    {
+      "path": "/items/7876977574",
+      "title": "CK Underwear"
+    },
+    {
+      "path": "/items/7874051895",
+      "title": "Goyard Cardholder"
+    },
+    {
+      "path": "/items/7873981213",
+      "title": "Supreme Backpack"
+    },
+    {
+      "path": "/items/7877042486",
+      "title": "Carhartt Jacket"
+    },
+    {
+      "path": "/items/7876979176",
+      "title": "Stone Island Down Coat"
+    },
+    {
+      "path": "/items/7873935273",
+      "title": "Ralph Lauren T-shirt"
+    },
+    {
+      "path": "/items/7873938863",
+      "title": "Nike Nocta T-shirt"
+    },
+    {
+      "path": "/items/7877133794",
+      "title": "iPhone Case"
+    },
+    {
+      "path": "/items/7873942485",
+      "title": "AirPods Max USB-C & Beats Studio Pro"
+    },
+    {
+      "path": "/items/7877088298",
+      "title": "Rolex Watches"
+    },
+    {
+      "path": "/items/7873989499",
+      "title": "Audemars Piguet Watches"
+    }
   ]
 }

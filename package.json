@@ -4,9 +4,10 @@
   "description": "Independent Kakobuy spreadsheet navigation by category and budget, with product photos, QC reading guides and detail checklists.",
   "type": "module",
   "scripts": {
-    "dev": "vitepress dev",
-    "build": "vitepress build",
-    "preview": "vitepress preview"
+    "dev": "node scripts/render-catalogue.mjs && node scripts/sync-preview-manifest.mjs && vitepress dev",
+    "build": "node scripts/render-catalogue.mjs && node scripts/sync-preview-manifest.mjs && vitepress build",
+    "preview": "vitepress preview",
+    "test:catalogue": "node --test scripts/test_catalogue.mjs"
   },
   "devDependencies": {
     "sharp": "^0.35.3",

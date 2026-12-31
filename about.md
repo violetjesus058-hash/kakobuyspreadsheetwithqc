@@ -1,32 +1,36 @@
 ---
 title: "About | Kakobuy Spreadsheet With QC"
-description: "Learn how this independent Kakobuy product hub connects category and budget navigation with product images, QC references and practical buying guides."
+description: "How our independent KakoBuy product index uses supplied styles, source prices and parent-level QC references, with honest limitations and useful buying guides."
 titleTemplate: false
 section: Site information
 ---
 
 # Product navigation, with a closer look
 
-Kakobuy Spreadsheet With QC helps you find products by category and item budget, then understand the details worth checking before buying or forwarding. We are an independent navigation and information site, not the official Kakobuy website, a seller or an inspection service.
+Kakobuy Spreadsheet With QC helps you find a style, inspect its product file and compare supplied QC references before leaving for KakoBuy. We are an independent information site—not the official platform, a seller or an inspection service.
 
-## Find a product before reading a long guide
+## Browse here before you leave
 
-Our homepage puts categories and budget entries first. They open the linked ProductSite catalog with Kakobuy selected as the buying platform. The [spreadsheet guide](/spreadsheet-guide) explains how to match a product, source link and style. The [QC photo guide](/qc-photo-guide) explains how to compare useful photo references without mistaking them for a guarantee.
+Start in the [on-site catalogue](/catalogue), choose a category or budget and open a style card. Each card represents one style. All styles from the same original Weidian item share one product file and the same original KakoBuy destination. Read a practical guide without losing your product context, or compare a different product from the related files.
 
-For more specific questions, [size and defect checks](/arrival-checks) covers measurements, close-ups and recording a concern. The [first-order guide](/guide) explains the item stage, warehouse review and international forwarding costs. Each guide includes a temporary QC reading checklist.
+The [spreadsheet guide](/spreadsheet-guide) explains this path. The [QC photo guide](/qc-photo-guide), [size and defect checks](/arrival-checks) and [first-order guide](/guide) address the next decisions. Their checklists are temporary reading notes, not inspection or order approvals.
 
-## Product images and QC references
+## Where the records come from
 
-Images identified as catalog photos come from the supplied product catalog and its linked image sources. They are not images we generated, and they are not automatically warehouse inspection evidence. Where the provenance of a photo does not establish a warehouse order, we label it as a catalog image rather than claiming it is QC. An additional angle can help explain what to inspect, but a photography style alone does not prove its origin.
+The owner supplied a catalogue of 267 parent products and 6,798 style cards. This preview shows a smaller first selection; it does not publicly expose the future queue. Images, style names, sizes and prices retain the supplied source information. Source item prices and USD conversions are references, not live quotes. We do not invent stock, ratings, seller tests or size recommendations.
 
-Corresponding QC references should be checked against the original marketplace product link, selected variant and available order details. Existing QC photos can help before purchase; your own order's warehouse photos still need to be reviewed after arrival. Coverage and available views vary by product. Photos do not establish authenticity, material performance, seller reliability or future-batch consistency. This site does not maintain its own searchable warehouse-photo database or perform product tests.
+The [update shelf](/new-arrivals) distinguishes a prepared preview from a real release. The independent release plan can start with two products per available category and later add up to two parents per day, including all sibling styles. That schedule is not active in this preview, and no fabricated publication dates are shown.
 
-## How our external links work
+## Listing photos and supplied QC
 
-Category and budget links use the destination's supported filter parameters. Selecting Kakobuy changes the buying links, not the underlying collection. The default curated order is not a sales ranking. Budget entries refer to displayed item prices in USD, excluding possible domestic delivery, service charges, international shipping and taxes.
+Listing images show the design; they are not automatically warehouse evidence. The separate QC workbook is matched using the exact Weidian item ID, original source URL and original platform link before the buying destination is adapted to KakoBuy. A matching row establishes which parent product the attachment belongs to, not a proven match to a particular style, size, colour or batch.
 
-Product links include referral attribution and sponsored/nofollow link attributes. They open in a new tab. A link is not an official partnership, brand authorization, promised discount or stock guarantee. Confirm the current source listing and agent terms before paying, especially when a product link redirects to a replacement listing.
+Where the source audit flags a mismatch or dead reference, the gallery is withheld and a warning is shown. Missing references remain missing. Source audit notes are not an independent inspection by this site. We do not replace missing evidence with unrelated photos or claim that a picture proves authenticity, performance or future-batch quality. Review your own order’s warehouse photos after purchase.
 
-## Community and official order support
+## External product links
 
-Our <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> is an entry point for finding products, site feedback and after-sales discussion. We cannot access agent accounts, process a refund or extend a return deadline. Use the relevant platform's official order channel for account-specific requests, returns and claims. Keep passwords, payment details, identity documents and full private order records out of public messages.
+Only the optional buying action leaves for the supplied KakoBuy item URL. It retains the original referral code, opens in a new tab and uses `nofollow sponsored noopener noreferrer`. It is not an official partnership, promised discount, brand authorization or stock guarantee. Confirm the current seller listing, variant, final price and agent terms before paying.
+
+## Community is not official support
+
+Our <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> is for finding products, site feedback and after-sales discussion. We cannot access agent accounts, process refunds or extend return deadlines. Use the platform’s official order channel for account-specific action. Keep passwords, payment details, identity documents and private order records out of public messages.

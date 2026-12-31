@@ -12,13 +12,13 @@ Start with a product you want, not a gallery of unrelated inspection pictures. T
 
 ## Choose a category and a realistic item budget
 
-Begin with one need: everyday sneakers, a roomy hoodie, or a compact shoulder bag. Use category and price filters to narrow the catalog before comparing details. For example, open <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=sneakers&price=30-50&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_spreadsheet_guide" target="_blank" rel="nofollow sponsored noopener noreferrer">Kakobuy sneakers in the $30–$50 item range</a>, then select a product and inspect its linked QC.
+Begin with one need: everyday sneakers, a roomy hoodie, or a compact shoulder bag. Use category and price filters to narrow the [on-site catalogue](/catalogue) before comparing details. For example, open [Kakobuy sneakers in the $30–$50 item range](/catalogue?category=sneakers&budget=30-50), then select a style and inspect the product file's supplied QC.
 
-For a different budget, compare <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=hoodies&price=20-30&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_spreadsheet_guide" target="_blank" rel="nofollow sponsored noopener noreferrer">hoodies in the $20–$30 item range</a>. These USD filters describe the item price only, excluding shipping and taxes. “Popular” is a curated browsing order, not a verified sales ranking. Confirm the current price and available variants on the destination listing before paying.
+For a different budget, compare [hoodies in the $20–$30 item range](/catalogue?category=hoodies&budget=20-30). These filters use approximate source item prices in USD, excluding shipping and taxes. Source order is not a sales ranking. A small preview can have no results for a particular combination; clear one filter to continue. Confirm current prices and variants on KakoBuy before paying.
 
 ## Open the product and match the reference
 
-On a promising product, compare the destination product link, seller, selected variant, size, and reference date. Similar names or nearly identical thumbnails do not establish that two listings are the same. Save the exact product link and option you intend to order rather than relying on a screenshot of the catalog card.
+On a promising product, compare the original Weidian source link, selected variant, source size notes and any available reference date. Our workbook matches the parent item using its exact source identifiers; it does not independently identify the selected style or batch. Similar names or thumbnails do not establish that two listings are the same. Save the exact product link and option rather than relying on a card screenshot.
 
 Suppose you want a black hoodie in medium. QC of the same design in gray, from another seller, or from an older batch can illustrate construction, but it cannot establish the black medium's current measurements. Look for the closest available match and write down what remains uncertain. Batch inconsistency means even a close historical match is not a promise about the next item.
 

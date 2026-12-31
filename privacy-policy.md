@@ -1,36 +1,48 @@
 ---
 title: "Privacy Policy | Kakobuy Spreadsheet With QC"
-description: "How this independent Kakobuy product hub handles technical data, category and budget selections, temporary QC checklists and external community links."
+description: "How this independent KakoBuy catalogue handles browsing filters, temporary QC checklists, remote product images, referral links and community contact."
 titleTemplate: false
 section: Site information
 ---
 
 # Privacy Policy
 
-**Last updated: December 4, 2026**
+**Last updated: December 31, 2026**
 
-Kakobuy Spreadsheet With QC is an independent information and navigation website. We do not sell merchandise, create shopping-agent accounts, process purchases or access warehouse orders. This policy covers this website, not the external product directory, any shopping platform or Discord.
+Kakobuy Spreadsheet With QC is an independent information website. We do not sell merchandise, create shopping-agent accounts, process purchases or access warehouse orders. This policy covers this site, not KakoBuy, image providers, hosting services or Discord.
 
-## Browsing this product hub
+## Browsing and temporary choices
 
-The website does not require an account and contains no checkout, order-upload form or payment form. Category and budget selections build a link to the external catalog; the choices appear in that destination URL. Review checklists operate in the current page. Checklist selections are temporary frontend state; this implementation does not send them to a server or store them in browser local storage. They do not approve, inspect or modify an actual order.
+You do not need an account. There is no checkout, payment form or order-upload form. Catalogue filters appear in the site’s URL so you can reopen a selection. Product links may carry a selected style and a safe internal return path. Product and gallery choices are browser-side state; they do not modify an actual shopping-agent order.
 
-Hosting and security providers may receive ordinary technical request data, such as IP address, browser type, requested page, timestamp and error information. Such information may be used to deliver pages, protect the service and diagnose faults. Hosting-level analytics may be enabled by the hosting operator; this site's deployment source does not load advertising pixels or third-party analytics scripts. Fonts and displayed product images are served as local site assets.
+QC checklists operate in the current page and are not sent to a server or saved in local storage. Where browser session storage is used to preserve a reading path, it contains only catalogue, item and style context—not account or order details. Do not enter sensitive personal data in search boxes or URLs.
 
-## External links and attribution
+## Third-party visit analytics
 
-Product-directory links include a site identifier, referral medium and section campaign in `utm_*` parameters. These describe which site and section a click came from; we do not place names, email addresses or order numbers in those parameters. Product links open in a new tab with `nofollow sponsored noopener noreferrer`. The destination still receives the URL you open and ordinary technical request data, even when the browser does not send a referring-page header.
+This site loads the 51.LA analytics script to help the operator understand visits and usage. The provider may receive browsing and technical request data, such as page URLs, referral information and browser or device details. URLs may include catalogue filters or product-reading context; do not enter personal or order information into search fields or URLs. Analytics does not give this site access to your KakoBuy account or orders.
 
-Once you leave this site, the destination controls its own cookies, accounts and data collection. Read its current privacy policy before sharing personal information or paying. A directory link is not a guarantee about the destination or its products.
+51.LA operates the external analytics service under its own policies. Browser privacy settings or content blockers may prevent the script from loading; the catalogue and QC features remain usable when it is blocked. No analytics dashboard results or verified visit counts are claimed by this preview.
+
+## Technical data and image requests
+
+Hosting and security providers may receive ordinary request data such as IP address, browser type, requested page, timestamp and errors. They may use this information to deliver pages, protect the service and diagnose faults. Hosting-level analytics may be enabled by the hosting operator, separately from the 51.LA script described above.
+
+Fonts, site illustrations and cached product listing photos are local assets. The listing cache uses the supplied original images, with only aspect-preserving resizing and format conversion. Supplied QC references retain their original image-host URLs. Those hosts receive image requests and ordinary technical information according to their own policies. An unavailable source image may be retried; it is not replaced with a fabricated reference.
+
+## External links and referral attribution
+
+The optional product action opens the original KakoBuy link, including its supplied affiliate code. It uses `nofollow sponsored noopener noreferrer` and opens in a new tab. No name, email address or order number is added by this site. The destination still receives the URL you open and ordinary request data.
+
+Once you leave this site, the destination controls its own accounts, cookies and data collection. Read its current privacy policy before sharing personal information or paying. A link is not a guarantee about a destination or its products.
 
 ## Discord community contact
 
-The <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> is our contact entry point for product-finding, site feedback and after-sales discussion. Discord operates its own service and privacy rules. Public messages may be visible to other members.
+The <a href="https://discord.gg/jtc399kUQV" target="_blank" rel="nofollow noopener noreferrer">Discord community</a> is for product-finding, site feedback and after-sales discussion. Discord operates its own service and privacy rules. Public messages may be visible to other members.
 
-Do not post passwords, payment details, full addresses, identity documents or complete private order records. Contact your shopping platform through its official order channel for account-specific support. This website and its community cannot access an agent account, issue a refund or decide a shipping claim.
+Do not post passwords, payment details, full addresses, identity documents or complete private order records. Use your shopping platform’s official channel for account-specific support. This site and its community cannot access agent accounts, issue refunds or decide shipping claims.
 
-## Your choices and privacy enquiries
+## Your choices
 
-You may stop using the site, avoid external links and manage website permissions through your browser. For a privacy enquiry, use the community entry point to ask for a suitable private contact route without posting sensitive data publicly. The availability of access, correction or deletion rights depends on the applicable law and the data actually held. Requests about a third-party account belong with that provider.
+You may stop using the site, avoid external links, clear browser session data and manage website permissions through your browser. For a privacy enquiry, ask through the community for a suitable private contact route without posting sensitive data publicly. Rights depend on applicable law and the data actually held; third-party account requests belong with the relevant provider.
 
-No online service can guarantee complete security. We may revise this policy when the implementation or hosting setup changes; the date above identifies the current version.
+No online service can guarantee complete security. We may revise this policy when the implementation or hosting setup changes.

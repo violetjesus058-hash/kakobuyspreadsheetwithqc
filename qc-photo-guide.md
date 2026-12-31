@@ -8,7 +8,7 @@ qcChecklist: true
 
 # Read QC photos in the product's context
 
-A useful QC review begins with the product listing. Enter the catalog by category and budget, open a matching product, then inspect its corresponding QC images alongside the details you intend to buy. For practice, browse <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=sneakers&price=30-50&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_qc_photo_guide" target="_blank" rel="nofollow sponsored noopener noreferrer">sneakers in the $30–$50 item range</a>. Prices are item USD only, excluding shipping and taxes; “popular” means curated order, not verified sales rank.
+A useful QC review begins with the product listing. Enter our [on-site catalogue](/catalogue), open a style card and choose the QC thumbnails in its product file. For practice, browse [sneakers in the $30–$50 item range](/catalogue?category=sneakers&budget=30-50). The budget uses approximate source USD item prices, excluding shipping and taxes. Clear a filter if the preview has no matching style. Supplied QC is parent-level evidence, not a proven match to the chosen style, colour, size or batch.
 
 ## Establish which item the pictures show
 

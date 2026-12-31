@@ -8,7 +8,7 @@ qcChecklist: true
 
 # Check size and defects before forwarding
 
-Product discovery and inspection are separate decisions. Start in a category and budget, open a matching product, and review its corresponding QC images before buying. For example, compare <a href="https://productsite-8wf.pages.dev/?view=styles&platform=kakobuy&category=pants&price=20-30&sort=popular&utm_source=kakobuy_withqc&utm_medium=referral&utm_campaign=article_arrival_checks" target="_blank" rel="nofollow sponsored noopener noreferrer">pants in the $20–$30 item range</a>. That USD filter excludes shipping and taxes, and “popular” is curated order rather than a sales ranking. Past-order references inform your choice; your own-order warehouse QC supports the later forwarding decision.
+Product discovery and inspection are separate decisions. Start in our [on-site catalogue](/catalogue), open a style card and review its product file's supplied QC. For example, compare [pants in the $20–$30 item range](/catalogue?category=pants&budget=20-30). These are approximate source USD item prices, excluding shipping and taxes—not live quotes. Clear a filter if the preview has no matching style. Parent-level references inform your questions; your own-order warehouse QC supports the later forwarding decision.
 
 ## Confirm the ordered item before judging fit
 
