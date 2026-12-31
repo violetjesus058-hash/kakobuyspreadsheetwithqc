@@ -14,7 +14,7 @@ Start with a product you want, not a gallery of unrelated inspection pictures. T
 
 Begin with one need: everyday sneakers, a roomy hoodie, or a compact shoulder bag. Use category and price filters to narrow the [on-site catalogue](/catalogue) before comparing details. For example, open [Kakobuy sneakers in the $30–$50 item range](/catalogue?category=sneakers&budget=30-50), then select a style and inspect the product file's supplied QC.
 
-For a different budget, compare [hoodies in the $20–$30 item range](/catalogue?category=hoodies&budget=20-30). These filters use approximate source item prices in USD, excluding shipping and taxes. Source order is not a sales ranking. A small preview can have no results for a particular combination; clear one filter to continue. Confirm current prices and variants on KakoBuy before paying.
+For a different budget, compare [hoodies in the $20–$30 item range](/catalogue?category=hoodies&budget=20-30). These filters use approximate source item prices in USD, excluding shipping and taxes. Source order is not a sales ranking. The available collection can have no results for a particular combination; clear one filter to continue. Confirm current prices and variants on KakoBuy before paying.
 
 ## Open the product and match the reference
 

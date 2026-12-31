@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "enabled": true,
+  "siteId": "kakobuyspreadsheetwithqc",
+  "project": "kakobuyspreadsheetwithqc",
+  "timezone": "Asia/Shanghai",
+  "dailyLimit": 2
+}

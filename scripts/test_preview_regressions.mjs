@@ -37,6 +37,6 @@ test('canonical ledger directory alias cannot be finalized',()=>{
  try {
   symlinkSync(data,path.join(dir,'alias'),'dir');
   const result=spawnSync(process.execPath,['scripts/catalogue-release.mjs','finalize','--state',path.join(dir,'alias','catalogue-release-state.json')],{cwd:root,encoding:'utf8'});
-  assert.notEqual(result.status,0);assert.match(result.stderr,/Canonical preview cannot be finalized/);assert.deepEqual(readFileSync(ledger),before);
+  assert.notEqual(result.status,0);assert.match(result.stderr,/Canonical (?:preview|state) cannot be finalized/);assert.deepEqual(readFileSync(ledger),before);
  }finally{rmSync(dir,{recursive:true,force:true});}
 });

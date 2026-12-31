@@ -8,7 +8,7 @@ qcChecklist: true
 
 # Read QC photos in the product's context
 
-A useful QC review begins with the product listing. Enter our [on-site catalogue](/catalogue), open a style card and choose the QC thumbnails in its product file. For practice, browse [sneakers in the $30–$50 item range](/catalogue?category=sneakers&budget=30-50). The budget uses approximate source USD item prices, excluding shipping and taxes. Clear a filter if the preview has no matching style. Supplied QC is parent-level evidence, not a proven match to the chosen style, colour, size or batch.
+A useful QC review begins with the product listing. Enter our [on-site catalogue](/catalogue), open a style card and choose the QC thumbnails in its product file. For practice, browse [sneakers in the $30–$50 item range](/catalogue?category=sneakers&budget=30-50). The budget uses approximate source USD item prices, excluding shipping and taxes. Clear a filter if the available collection has no matching style. Supplied QC is parent-level evidence, not a proven match to the chosen style, colour, size or batch.
 
 ## Establish which item the pictures show
 

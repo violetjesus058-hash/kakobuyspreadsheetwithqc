@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createInitialState, buildSnapshot, prepareBatch, finalizeBatch, normalizeTimestamp, validateCandidate } from '../.vitepress/theme/release-logic.mjs';
 import { applyQcReferences } from '../.vitepress/theme/catalogue-logic.mjs';
+import { canonicalRenderState, fileIdentity } from './catalogue-transaction.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dataDirectory = path.join(root, '.vitepress/theme/data');
@@ -20,13 +21,14 @@ const help = `Usage: node scripts/catalogue-release.mjs <command> [options]
   render    [--state PATH] [--candidate PATH] [--output PATH]
   finalize  --state /tmp/PATH --candidate PATH --deployment-url HTTPS_URL [--at ISO]
 
-Canonical state is an unapproved revision-0 preview and cannot be finalized.
+Canonical preview or explicitly activated production may be rendered.
+Canonical finalization requires catalogue-transaction.mjs finalize --receipt.
 Alternative states/candidates/outputs must be isolated JSON files under /tmp.
 CATALOGUE_RELEASE_STATE, CATALOGUE_RELEASE_CANDIDATE and
 CATALOGUE_SNAPSHOT_OUTPUT may provide explicit isolated CI inputs/outputs.
 Preparing never advances the ledger. Finalization records a caller-supplied
 successful *.pages.dev receipt only; it does not deploy or verify remote success.
-No scheduler, catch-up release or remote publication is enabled.
+Production rendering preserves the validated exact canonical pending batch.
 `;
 const allowed = { init: ['state'], status: ['state'], prepare: ['state', 'output', 'at'], render: ['state', 'candidate', 'output'], finalize: ['state', 'candidate', 'deployment-url', 'at'] };
 function parseArgs(argv) {
@@ -45,20 +47,15 @@ function parseArgs(argv) {
   return { command, options };
 }
 const readJson = async file => JSON.parse(await readFile(file, 'utf8'));
-async function identity(file) {
-  try { return await realpath(file); } catch (error) {
-    if (error.code !== 'ENOENT') throw error;
-    return path.join(await realpath(path.dirname(file)).catch(() => path.dirname(file)), path.basename(file));
-  }
-}
+const identity = fileIdentity;
 const inTmp = file => file.startsWith('/tmp/') && file !== '/tmp/';
 async function guardOutput(file, protectedPaths = [], canonical = null) {
   const target = await identity(file);
   if (!file.endsWith('.json')) throw new Error('Output must be JSON');
   if (canonical ? target !== await identity(canonical) && !inTmp(target) : !inTmp(target)) throw new Error('Output must be the declared canonical file or an isolated /tmp JSON file');
   const link = await lstat(file).catch(error => { if (error.code !== 'ENOENT') throw error; return null; });
-  if (link?.isSymbolicLink() || (link && !link.isFile())) throw new Error('Output cannot be a symlink or non-file');
-  for (const input of [...originals, sourcePath, qcSourcePath, manifestPath, ...protectedPaths]) {
+  if (link?.isSymbolicLink() || (link && (!link.isFile() || link.nlink !== 1))) throw new Error('Output cannot be a symlink, hardlink or non-file');
+  for (const input of [...originals, sourcePath, qcSourcePath, manifestPath, ...['catalogue-pending-release.json', 'catalogue-automation.json', 'catalogue-finalization-recovery.json'].map(name => path.join(dataDirectory, name)), ...protectedPaths]) {
     if (target === await identity(input)) throw new Error(`Refusing protected output: ${input}`);
     if (link) {
       const other = await stat(input).catch(error => { if (error.code !== 'ENOENT') throw error; return null; });
@@ -74,9 +71,6 @@ async function writeJson(file, value, exclusive = false) {
   try { await writeFile(temporary, content, { flag: 'wx' }); await rename(temporary, file); }
   finally { await unlink(temporary).catch(error => { if (error.code !== 'ENOENT') throw error; }); }
 }
-function requireCanonicalPreview(state) {
-  if (state.mode !== 'preview' || state.revision !== 0 || state.approvals?.publication !== false || state.approvals?.imageRights !== false || state.published.length || state.events.length) throw new Error('Canonical ledger must remain an unapproved revision-0 preview');
-}
 async function main() {
   const { command, options } = parseArgs(process.argv.slice(2));
   if (command === 'help') { process.stdout.write(help); return; }
@@ -86,12 +80,12 @@ async function main() {
   const dataset = await readJson(sourcePath);
   if (command === 'init') {
     try { await writeJson(statePath, createInitialState(dataset), true); console.log(JSON.stringify({ changed: true, reason: 'initialized-preview', state: statePath })); }
-    catch (error) { if (error.code !== 'EEXIST') throw error; const existing = await readJson(statePath); buildSnapshot(dataset, existing); if (canonicalState) requireCanonicalPreview(existing); console.log(JSON.stringify({ changed: false, reason: 'state-exists', state: statePath })); }
+    catch (error) { if (error.code !== 'EEXIST') throw error; const existing = await readJson(statePath); buildSnapshot(dataset, existing); if (canonicalState) await canonicalRenderState(dataset, existing); console.log(JSON.stringify({ changed: false, reason: 'state-exists', state: statePath })); }
     return;
   }
   const state = await readJson(statePath);
   const snapshot = buildSnapshot(dataset, state);
-  if (canonicalState) requireCanonicalPreview(state);
+  const canonicalProjection = canonicalState ? await canonicalRenderState(dataset, state) : null;
   if (command === 'status') {
     const withQc = applyQcReferences(snapshot, await readJson(qcSourcePath));
     const qcCounts = {};
@@ -118,14 +112,14 @@ async function main() {
     const outputIdentity = await identity(output);
     if ((candidatePath || !canonicalState) && (!inTmp(outputIdentity) || outputIdentity === await identity(defaultSnapshot))) throw new Error('Isolated state/candidate rendering requires explicit /tmp output; canonical preview cannot be overwritten');
     await guardOutput(output, [statePath, defaultState, ...(candidatePath ? [candidatePath] : [])], defaultSnapshot);
-    let renderState = state;
+    let renderState = canonicalProjection ?? state;
     if (candidatePath) { const candidate = await readJson(candidatePath); validateCandidate(state, candidate); renderState = candidate.nextState; }
     const rendered = applyQcReferences(buildSnapshot(dataset, renderState), await readJson(qcSourcePath));
     await writeJson(output, rendered);
     console.log(JSON.stringify({ changed: true, reason: 'snapshot-rendered', output, mode: rendered.release.mode, parentCount: rendered.products.length, styleCount: rendered.cards.length }));
     return;
   }
-  if (canonicalState) throw new Error('Canonical preview cannot be finalized; use an isolated /tmp simulation ledger');
+  if (canonicalState) throw new Error('Canonical state cannot be finalized here; use catalogue-transaction.mjs finalize --receipt PATH or an isolated /tmp simulation ledger');
   if (!candidatePath) throw new Error('finalize requires --candidate PATH or CATALOGUE_RELEASE_CANDIDATE');
   if (!options['deployment-url']) throw new Error('finalize requires --deployment-url HTTPS_URL');
   await guardOutput(statePath, [candidatePath, defaultState, defaultSnapshot]);

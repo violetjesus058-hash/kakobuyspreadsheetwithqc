@@ -13,6 +13,9 @@ const budget = ref("");
 const query = ref("");
 const heroView = ref("qc");
 const imageFailed = ref(false);
+const isPreview = computed(() => snapshot.release?.mode === 'preview');
+const latestPublishedAt = computed(() => (snapshot.release?.events || []).filter(event => event.deployedAt === event.publishedAt && /^https:\/\/[a-f0-9]{8}\.kakobuyspreadsheetwithqc\.pages\.dev\/?$/.test(event.deploymentUrl || '') && Number.isFinite(Date.parse(event.publishedAt))).at(-1)?.publishedAt || '');
+const latestPublicationDate = computed(() => latestPublishedAt.value ? new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeZone: 'Asia/Shanghai' }).format(new Date(latestPublishedAt.value)) : '');
 const visibleCategories = computed(() => categories.filter(item => snapshot.products.some(product => product.category.l2 === item.id)));
 const discoveryUrl = computed(() => {
   const params = new URLSearchParams();
@@ -33,7 +36,7 @@ function chooseView(view) { heroView.value = view; imageFailed.value = false; }
   <div class="catalog-home">
     <section class="hero" aria-labelledby="home-title">
       <div class="hero-copy">
-        <p class="eyebrow">The product & photo index / 2027</p>
+        <p class="eyebrow">The independent product & photo index</p>
         <h1 id="home-title">Kakobuy Spreadsheet<br /><span>With QC.</span></h1>
         <p class="hero-strap">Find the item.<br />Then look closer.</p>
         <p class="hero-intro">Explore real styles, open the full product file and inspect its supplied QC references—all here, before you leave for KakoBuy.</p>
@@ -41,7 +44,7 @@ function chooseView(view) { heroView.value = view; imageFailed.value = false; }
           <a href="/catalogue" class="button sand">Browse finds & QC <span aria-hidden="true">→</span></a>
           <a href="/qc-photo-guide" class="hero-link">How to read QC photos <span aria-hidden="true">→</span></a>
         </div>
-        <p class="hero-count"><strong>{{ snapshot.release.parentCount }}</strong> product files · <strong>{{ snapshot.release.styleCount }}</strong> styles · preview selection</p>
+        <p class="hero-count"><strong>{{ snapshot.release.parentCount }}</strong> product files · <strong>{{ snapshot.release.styleCount }}</strong> styles · {{ isPreview ? 'preview selection' : 'available collection' }}</p>
       </div>
       <div v-if="featureProduct && featureCard" class="hero-archive" aria-label="A real product file with listing and supplied QC images">
         <div class="archive-top"><span class="eyebrow">The product file</span><LineIcon name="search" /><span>01 / LOOK CLOSER</span></div>
@@ -72,16 +75,16 @@ function chooseView(view) { heroView.value = view; imageFailed.value = false; }
     <section id="product-finds" class="section-wrap home-finds" aria-labelledby="finds-heading">
       <div class="section-heading"><div><p class="eyebrow">A few files to start with</p><h2 id="finds-heading">A style catches your eye.<br />The details stay together.</h2></div><p>Each card is one style. Its product file keeps all sibling styles, source prices and available QC references in one place.</p></div>
       <ProductCatalogue compact />
-      <a href="/catalogue" class="inline-link home-all-finds">Browse the full preview catalogue <span aria-hidden="true">→</span></a>
+      <a href="/catalogue" class="inline-link home-all-finds">{{ isPreview ? 'Browse the full preview catalogue' : 'Browse the full catalogue' }} <span aria-hidden="true">→</span></a>
     </section>
 
     <section id="latest-files" class="home-latest" aria-labelledby="latest-heading">
-      <div class="section-heading"><div><p class="eyebrow">The update shelf</p><h2 id="latest-heading">New files.<br />More to look through.</h2></div><div><p>Prepared for this preview. Dates will appear only after a real approved release—not as a simulated daily history.</p><a href="/new-arrivals" class="inline-link">View the update shelf <span aria-hidden="true">→</span></a></div></div>
+      <div class="section-heading"><div><p class="eyebrow">The update shelf</p><h2 id="latest-heading">New files.<br />More to look through.</h2></div><div><p v-if="isPreview">Prepared for this preview. Dates will appear only after a confirmed production release—not as a simulated daily history.</p><p v-else-if="latestPublishedAt">Latest confirmed publication: <time :datetime="latestPublishedAt">{{ latestPublicationDate }}</time> (Asia/Shanghai). Browse the latest parent files below; a scheduled run does not always add products.</p><p v-else>The available product files are awaiting publication confirmation. Confirmed dates will appear here; no daily release history has been invented.</p><a href="/new-arrivals" class="inline-link">View the update shelf <span aria-hidden="true">→</span></a></div></div>
       <CatalogueUpdates compact />
     </section>
 
     <section id="categories" class="section-wrap category-section" aria-labelledby="category-heading">
-      <div class="section-heading"><div><p class="eyebrow">Start with the product</p><h2 id="category-heading">Your next find,<br />filed by category.</h2></div><p>Pick a category, compare the real styles and keep browsing here. Every visible group has products in this preview.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Start with the product</p><h2 id="category-heading">Your next find,<br />filed by category.</h2></div><p>Pick a category, compare the real styles and keep browsing here. {{ isPreview ? 'Every visible group has products in this preview.' : 'Every visible group has products in the available collection.' }}</p></div>
       <div class="category-list"><a v-for="(item, index) in visibleCategories" :key="item.id" :href="`/catalogue?category=${item.id}`" class="category-entry"><span class="category-index" aria-hidden="true">{{ String(index + 1).padStart(2, '0') }}</span><LineIcon :name="item.icon" /><div><h3>{{ item.label }}</h3><p>{{ item.note }}</p></div><span class="entry-arrow" aria-hidden="true">→</span></a></div>
       <p class="section-note">More supplied groups, including sets and knitwear, are available in the full catalogue. Inclusion is not a quality or authenticity endorsement.</p>
     </section>

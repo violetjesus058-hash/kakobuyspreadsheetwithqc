@@ -1,13 +1,13 @@
 {
   "version": 1,
   "revision": 0,
-  "mode": "preview",
+  "mode": "active",
   "paused": false,
   "timezone": "Asia/Shanghai",
   "dailyLimit": 2,
   "approvals": {
-    "publication": false,
-    "imageRights": false
+    "publication": true,
+    "imageRights": true
   },
   "seedProductIds": [
     "wd_7874002343",

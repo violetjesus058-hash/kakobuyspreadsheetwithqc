@@ -35,6 +35,14 @@ const compactCards = computed(() => {
 const visibleCards = computed(() => props.compact ? compactCards.value : filtered.value.slice((page.value - 1) * pageSize, page.value * pageSize));
 const matchedParents = computed(() => new Set(filtered.value.map((card) => card.productId)).size);
 const isPreview = computed(() => snapshot.release?.mode === 'preview');
+const confirmedEvents = computed(() => (snapshot.release?.events || []).filter(event => event.deployedAt === event.publishedAt && /^https:\/\/[a-f0-9]{8}\.kakobuyspreadsheetwithqc\.pages\.dev\/?$/.test(event.deploymentUrl || '') && Number.isFinite(Date.parse(event.publishedAt))));
+const latestPublishedAt = computed(() => confirmedEvents.value.at(-1)?.publishedAt || '');
+function publicationFor(card) {
+  const parent = parentFor(card);
+  const value = parent?.firstPublishedAt;
+  return typeof value === 'string' && Number.isFinite(Date.parse(value)) && confirmedEvents.value.some(event => event.publishedAt === value && event.productIds?.includes(parent.productId)) ? value : '';
+}
+function dateText(value) { return new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeZone: 'Asia/Shanghai' }).format(new Date(value)); }
 const cataloguePath = computed(() => {
   const query = new URLSearchParams();
   for (const key of Object.keys(defaults)) if (active[key] && active[key] !== defaults[key]) query.set(key, active[key]);
@@ -94,7 +102,7 @@ onBeforeUnmount(() => { if (!props.compact) { window.removeEventListener('popsta
       <div><p class="file-eyebrow">The product files / {{ isPreview ? 'Preview collection' : 'Available collection' }}</p><component :is="compact ? 'h2' : 'h1'" id="catalogue-heading">{{ compact ? 'A few finds. A closer look.' : 'Find your next product file.' }}</component></div>
       <p>Real listing styles, source prices and parent-level QC references. Open a file before deciding what to buy.</p>
     </header>
-    <div class="collection-counts"><span><strong>{{ products.length }}</strong> parents</span><span><strong>{{ cards.length.toLocaleString() }}</strong> listing styles</span><span v-if="isPreview" class="preview-stamp">Prepared for preview</span><a v-if="compact" href="/catalogue" class="text-action">Browse the full preview <span aria-hidden="true">→</span></a></div>
+    <div class="collection-counts"><span><strong>{{ products.length }}</strong> parents</span><span><strong>{{ cards.length.toLocaleString() }}</strong> listing styles</span><span v-if="isPreview" class="preview-stamp">Prepared for preview</span><span v-else-if="latestPublishedAt">Latest publication <time :datetime="latestPublishedAt">{{ dateText(latestPublishedAt) }}</time> · Asia/Shanghai</span><span v-else>Awaiting publication confirmation</span><a v-if="compact" href="/catalogue" class="text-action">{{ isPreview ? 'Browse the full preview' : 'Browse the full catalogue' }} <span aria-hidden="true">→</span></a></div>
     <template v-if="!compact">
       <button type="button" class="filter-toggle" :aria-expanded="filtersOpen" aria-controls="catalogue-filters" @click="filtersOpen = !filtersOpen">{{ filtersOpen ? 'Close refinements' : 'Search & refine' }} <span aria-hidden="true">{{ filtersOpen ? '−' : '+' }}</span></button>
       <form id="catalogue-filters" class="catalogue-filters" :class="{ 'is-open': filtersOpen }" action="/catalogue" method="get" @submit.prevent="applyFilters">
@@ -114,13 +122,13 @@ onBeforeUnmount(() => { if (!props.compact) { window.removeEventListener('popsta
           <img v-if="card.image && !failedImages[card.image]" :src="listingImage(card.image)" :alt="`${card.name || parentFor(card)?.name} — ${styleLabel(card)}; listing photo, not warehouse QC`" width="600" height="600" loading="lazy" @error="failedImages[card.image] = true" />
           <div v-else class="image-unavailable"><span aria-hidden="true">—</span><p>{{ card.image ? 'Listing image could not load' : 'No listing image supplied' }}</p><span>Open the file for source details</span></div>
         </a>
-        <div class="file-copy"><div class="file-topline"><span>{{ parentFor(card)?.brand || card.brand || 'Source listing' }}</span><span v-if="isPreview">Preview</span></div><h3><a :href="cardLink(card)">{{ card.name || parentFor(card)?.name }}</a></h3><p class="style-name">{{ styleLabel(card) }}</p><p class="file-price">{{ price(card) }} <span>item only</span></p><p v-if="sizeText(card)" class="file-sizes">Source sizes: {{ sizeText(card) }}</p><p class="qc-line">{{ qcSummary(parentFor(card)?.qc) }}</p><a :href="cardLink(card)" class="file-action">Open product & QC <span aria-hidden="true">→</span></a></div>
+        <div class="file-copy"><div class="file-topline"><span>{{ parentFor(card)?.brand || card.brand || 'Source listing' }}</span><span v-if="isPreview">Preview</span></div><h3><a :href="cardLink(card)">{{ card.name || parentFor(card)?.name }}</a></h3><p class="style-name">{{ styleLabel(card) }}</p><p v-if="!isPreview && publicationFor(card)" class="style-name">First published <time :datetime="publicationFor(card)">{{ dateText(publicationFor(card)) }}</time></p><p v-else-if="!isPreview" class="style-name">Awaiting publication confirmation</p><p class="file-price">{{ price(card) }} <span>item only</span></p><p v-if="sizeText(card)" class="file-sizes">Source sizes: {{ sizeText(card) }}</p><p class="qc-line">{{ qcSummary(parentFor(card)?.qc) }}</p><a :href="cardLink(card)" class="file-action">Open product & QC <span aria-hidden="true">→</span></a></div>
       </article>
     </div>
-    <div v-else class="empty-state"><h2>No styles match these refinements.</h2><p>Try a broader keyword, category or item budget. Only available preview records are searchable.</p><button type="button" class="solid-action" @click="resetFilters">Clear refinements</button></div>
+    <div v-else class="empty-state"><h2>No styles match these refinements.</h2><p>Try a broader keyword, category or item budget. {{ isPreview ? 'Only available preview records are searchable.' : 'Only currently available records are searchable.' }}</p><button type="button" class="solid-action" @click="resetFilters">Clear refinements</button></div>
     <nav v-if="!compact && totalPages > 1" class="pagination" aria-label="Catalogue pages"><button type="button" :disabled="page === 1" @click="changePage(page - 1)">← Previous</button><span aria-live="polite">{{ page }} / {{ totalPages }}</span><button type="button" :disabled="page === totalPages" @click="changePage(page + 1)">Next →</button></nav>
     <p class="catalogue-note">Approximate source item prices are not live quotes. Domestic delivery, agent services, international shipping and taxes may be extra. Listing photos are separate from past-order, parent-level QC; neither guarantees a future style or batch.</p>
-    <a v-if="!compact" href="/new-arrivals" class="text-action">See the prepared preview records <span aria-hidden="true">→</span></a>
+    <a v-if="!compact" href="/new-arrivals" class="text-action">{{ isPreview ? 'See the prepared preview records' : 'See the latest product files' }} <span aria-hidden="true">→</span></a>
   </section>
 </template>
 

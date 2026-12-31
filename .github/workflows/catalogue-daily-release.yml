@@ -1,0 +1,149 @@
+name: KakoBuy daily product release
+
+on:
+  schedule:
+    # 08:17 Asia/Shanghai. GitHub may delay scheduled jobs.
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/catalogue-daily-release.yml'
+      - '.vitepress/theme/data/catalogue-automation.json'
+
+permissions:
+  contents: write
+  checks: read
+
+concurrency:
+  group: kakobuy-production-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'violetjesus058-hash/kakobuyspreadsheetwithqc' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout current main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.15.1
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Install build and image dependencies
+        run: |
+          pnpm install --frozen-lockfile
+          python3 -m pip install --disable-pip-version-check Pillow
+      - name: Test release transactions and deployment receipts
+        run: node --test scripts/test_catalogue_transaction.mjs scripts/test_cloudflare_receipt.mjs
+      - name: Prepare or recover the exact pending batch
+        id: stage
+        shell: bash
+        run: |
+          git pull --ff-only origin main
+          test "$(node -p 'JSON.parse(require("fs").readFileSync("package.json")).name')" = 'kakobuyspreadsheetwithqc'
+          node scripts/catalogue-transaction.mjs stage > "$RUNNER_TEMP/kakobuy-stage.json"
+          cat "$RUNNER_TEMP/kakobuy-stage.json"
+          echo "changed=$(node -p 'JSON.parse(require("fs").readFileSync(process.argv[1])).changed' "$RUNNER_TEMP/kakobuy-stage.json")" >> "$GITHUB_OUTPUT"
+          echo "reason=$(node -p 'JSON.parse(require("fs").readFileSync(process.argv[1])).reason' "$RUNNER_TEMP/kakobuy-stage.json")" >> "$GITHUB_OUTPUT"
+      - name: Materialize original listing images before deployment
+        if: steps.stage.outputs.changed == 'true'
+        run: python3 scripts/cache_listing_images.py
+      - name: Build and audit the candidate's actual visible routes
+        if: steps.stage.outputs.changed == 'true'
+        run: |
+          pnpm run build
+          python3 scripts/check_site.py
+          node scripts/check_interactions.mjs
+      - name: Persist exact candidate and trigger Cloudflare Git deployment
+        id: source
+        if: steps.stage.outputs.changed == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- .vitepress/theme/data/catalogue-release-state.json .vitepress/theme/data/catalogue-pending-release.json .vitepress/theme/data/catalogue-snapshot.json .vitepress/theme/data/catalogue-route-manifest.json .vitepress/theme/data/listing-image-cache.json public/manus-routes.json public/images/items/listing
+          if git diff --cached --quiet; then
+            CURRENT_SHA="$(git rev-parse HEAD)"
+            CF_STATUS="$(gh api "repos/violetjesus058-hash/kakobuyspreadsheetwithqc/commits/$CURRENT_SHA/check-runs?per_page=100" --jq '[.check_runs[] | select(.name == "Cloudflare Pages" and .app.slug == "cloudflare-workers-and-pages")] | sort_by(.id) | last | if . == null then "missing" elif .status == "completed" then .conclusion elif .status == "queued" or .status == "in_progress" then "pending" else "unknown" end')"
+            if [[ "$CF_STATUS" == 'success' || "$CF_STATUS" == 'pending' ]]; then
+              echo "sha=$CURRENT_SHA" >> "$GITHUB_OUTPUT"
+              echo 'Recovering the same source deployment without changing its publication date.'
+              exit 0
+            fi
+          fi
+          # An explicit retry commit also recovers a previous failed Git deployment.
+          git commit --allow-empty -m 'Stage exact KakoBuy product release candidate'
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Wait for the exact Cloudflare source deployment
+        if: steps.stage.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
+        run: node scripts/wait-cloudflare-check.mjs --sha "$SOURCE_SHA" --output "$RUNNER_TEMP/kakobuy-deployment-receipt.json" --timeout 900
+      - name: Finalize only the confirmed public batch
+        if: steps.stage.outputs.changed == 'true'
+        run: |
+          node scripts/catalogue-transaction.mjs finalize --receipt "$RUNNER_TEMP/kakobuy-deployment-receipt.json"
+          pnpm run build
+          python3 scripts/check_site.py
+          node scripts/check_interactions.mjs
+      - name: Persist confirmed ledger and public update records
+        id: final
+        if: steps.stage.outputs.changed == 'true'
+        shell: bash
+        run: |
+          git add -A -- .vitepress/theme/data/catalogue-release-state.json .vitepress/theme/data/catalogue-pending-release.json .vitepress/theme/data/catalogue-snapshot.json .vitepress/theme/data/catalogue-route-manifest.json .vitepress/theme/data/listing-image-cache.json public/manus-routes.json public/images/items/listing
+          git commit -m 'Record confirmed KakoBuy product release and update shelf'
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Verify final ledger commit is also live on Cloudflare
+        if: steps.stage.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FINAL_SHA: ${{ steps.final.outputs.sha }}
+        run: node scripts/wait-cloudflare-check.mjs --sha "$FINAL_SHA" --output "$RUNNER_TEMP/kakobuy-final-deployment-receipt.json" --timeout 900
+      - name: Retain candidate and deployment receipts for recovery
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kakobuy-release-transaction-${{ github.run_id }}
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 30
+          path: |
+            .vitepress/theme/data/catalogue-pending-release.json
+            .vitepress/theme/data/catalogue-release-state.json
+            .vitepress/theme/data/catalogue-finalization-recovery.json
+            ${{ runner.temp }}/kakobuy-stage.json
+            ${{ runner.temp }}/kakobuy-deployment-receipt.json
+            ${{ runner.temp }}/kakobuy-final-deployment-receipt.json
+      - name: Release summary
+        if: always()
+        env:
+          CHANGED: ${{ steps.stage.outputs.changed }}
+          REASON: ${{ steps.stage.outputs.reason }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
+          FINAL_SHA: ${{ steps.final.outputs.sha }}
+        run: |
+          {
+            echo '## KakoBuy release transaction'
+            echo '- Schedule: approximately 08:17 Asia/Shanghai; at most two new parent products per local day after the initial seed batch.'
+            echo "- Changed: ${CHANGED:-not prepared}; reason: ${REASON:-see failed step}."
+            echo "- Candidate source: ${SOURCE_SHA:-not pushed}."
+            echo "- Confirmed-ledger source: ${FINAL_SHA:-not pushed}."
+            echo '- A failed deployment does not consume the queue. A persisted pending candidate is recovered before selecting another batch.'
+            echo '- Deployment uses the existing Cloudflare Git connection, without new API secrets.'
+          } >> "$GITHUB_STEP_SUMMARY"

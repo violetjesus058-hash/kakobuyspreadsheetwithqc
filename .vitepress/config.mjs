@@ -68,10 +68,19 @@ export default defineConfig({
   },
   sitemap: {
     hostname: domain,
-    transformItems(items) { return items.filter(item => !preview || !previewRoute("/" + item.url.replace(/\.html$/, "").replace(/^\//, ""))); },
+    transformItems(items) {
+      const confirmed = snapshot.release.events.filter(event => event.deployedAt === event.publishedAt && /^https:\/\/[0-9a-f]{8}\.kakobuyspreadsheetwithqc\.pages\.dev\/?$/.test(event.deploymentUrl || ""));
+      const published = new Map(confirmed.flatMap(event => event.productIds.map(id => [id, event.publishedAt])));
+      return items.filter(item => !preview || !previewRoute("/" + item.url.replace(/\.html$/, "").replace(/^\//, ""))).map(item => {
+        const path = pagePath(item.url.replace(/^\//, "").replace(/\.html$/, ".md"));
+        const product = snapshot.products.find(product => path === `/items/${product.weidianId}`);
+        const lastmod = product ? published.get(product.productId) : ["/", "/catalogue", "/new-arrivals"].includes(path) ? confirmed.at(-1)?.publishedAt : null;
+        return lastmod ? { ...item, lastmod } : item;
+      });
+    },
   },
   vite: { server: { host: "0.0.0.0", port: 3000, strictPort: true, allowedHosts: true,
-    fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/catalogue-source.json", "**/qc-source.json", "**/catalogue-release-state.json", "**/catalogue-route-manifest.json", "**/requirements.md", "**/architecture.md", "**/scripts/**"] },
+    fs: { deny: [".env", ".env.*", "*.{crt,pem}", "**/.git/**", "**/catalogue-source.json", "**/qc-source.json", "**/catalogue-release-state.json", "**/catalogue-route-manifest.json", "**/catalogue-pending-release.json", "**/catalogue-automation.json", "**/catalogue-finalization-recovery.json", "**/requirements.md", "**/architecture.md", "**/scripts/**"] },
   } },
   markdown: { anchor: { placement: "after" } },
 });

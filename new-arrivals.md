@@ -1,9 +1,9 @@
 ---
 layout: catalogue
-title: "Prepared Product Files | Kakobuy Spreadsheet With QC"
-description: "See the available parent product files prepared for the KakoBuy preview, with source styles and parent-level QC status. No publication dates or quality verification are invented."
+title: "New Arrivals & Product Updates | Kakobuy Spreadsheet With QC"
+description: "Browse KakoBuy product updates with all sibling styles and supplied parent-level QC references. Publication dates appear only after a confirmed deployment."
 titleTemplate: false
-section: Prepared product files
+section: New arrivals and product updates
 ---
 
 <script setup>

@@ -7,9 +7,11 @@ const props = defineProps({ compact: { type: Boolean, default: false } });
 const failedImages = reactive({});
 const isPreview = computed(() => snapshot.release?.mode === 'preview');
 const stampFor = (product) => {
-  const updated = Date.parse(product.updatedAt);
-  const first = Date.parse(product.firstPublishedAt);
-  return Number.isFinite(updated) ? { value: product.updatedAt, label: 'Updated' } : Number.isFinite(first) ? { value: product.firstPublishedAt, label: 'First published' } : null;
+  const first = typeof product.firstPublishedAt === 'string' ? Date.parse(product.firstPublishedAt) : NaN;
+  const updated = typeof product.updatedAt === 'string' ? Date.parse(product.updatedAt) : NaN;
+  const confirmed = (snapshot.release?.events || []).some(event => event.publishedAt === product.firstPublishedAt && event.deployedAt === event.publishedAt && /^https:\/\/[a-f0-9]{8}\.kakobuyspreadsheetwithqc\.pages\.dev\/?$/.test(event.deploymentUrl || '') && event.productIds?.includes(product.productId));
+  if (!Number.isFinite(first) || !confirmed) return null;
+  return Number.isFinite(updated) && updated > first ? { value: product.updatedAt, label: 'Updated' } : { value: product.firstPublishedAt, label: 'First published' };
 };
 const records = computed(() => {
   const seen = new Set();
@@ -40,12 +42,12 @@ function priceFor(product) {
 
 <template>
   <section class="catalogue-updates" :class="{ 'is-compact': compact }" aria-labelledby="updates-heading">
-    <header class="updates-header"><div><p class="updates-eyebrow">Product archive / {{ isPreview ? 'Preview preparation' : 'Recent records' }}</p><component :is="compact ? 'h2' : 'h1'" id="updates-heading">{{ isPreview ? 'Prepared for a closer look.' : 'New arrivals & updated files.' }}</component></div><p>{{ isPreview ? 'These product files are prepared for an unpublished preview. Preparation order is not a publication date or a sales ranking.' : 'One record per parent product, ordered by its supplied update or first-publication timestamp.' }}</p></header>
-    <div class="updates-strip"><span>{{ snapshot.products?.length || 0 }} available parents · {{ (snapshot.cards?.length || 0).toLocaleString() }} styles</span><span v-if="isPreview" class="prepared-label">Prepared for preview</span><a v-if="compact" href="/new-arrivals">All preview records <span aria-hidden="true">→</span></a><a v-else href="/catalogue">Search all listing styles <span aria-hidden="true">→</span></a></div>
+    <header class="updates-header"><div><p class="updates-eyebrow">Product archive / {{ isPreview ? 'Preview preparation' : 'Recent records' }}</p><component :is="compact ? 'h2' : 'h1'" id="updates-heading">{{ isPreview ? 'Prepared for a closer look.' : 'New arrivals & updated files.' }}</component></div><p>{{ isPreview ? 'These product files are prepared for an unpublished preview. Preparation order is not a publication date or a sales ranking.' : 'One entry per available parent, with the latest confirmed publication or record update first. Dates use Asia/Shanghai. An empty scheduled run is not a new arrival.' }}</p></header>
+    <div class="updates-strip"><span>{{ snapshot.products?.length || 0 }} available parents · {{ (snapshot.cards?.length || 0).toLocaleString() }} styles</span><span v-if="isPreview" class="prepared-label">Prepared for preview</span><a v-if="compact" href="/new-arrivals">{{ isPreview ? 'All preview records' : 'All recent product files' }} <span aria-hidden="true">→</span></a><a v-else href="/catalogue">Search all listing styles <span aria-hidden="true">→</span></a></div>
     <div class="updates-grid">
       <article v-for="(product, index) in records" :key="product.productId || product.id" class="update-record">
         <a :href="linkFor(product)" class="update-image" :aria-label="`Open product file for ${product.name}`"><span class="archive-number" aria-hidden="true">{{ String(index + 1).padStart(2, '0') }} / PRODUCT FILE</span><img v-if="firstCard(product)?.image && !failedImages[firstCard(product).image]" :src="listingImage(firstCard(product).image)" :alt="`${product.name} — ${styleLabel(firstCard(product))}; listing photo, not warehouse QC`" width="600" height="600" loading="lazy" @error="failedImages[firstCard(product).image] = true" /><p v-else>Listing image {{ firstCard(product)?.image ? 'could not load' : 'not supplied' }}. No substitute photo added.</p></a>
-        <div class="update-copy"><p class="record-status"><span v-if="isPreview">Prepared for preview</span><template v-else-if="stampFor(product)">{{ stampFor(product).label }} <time :datetime="stampFor(product).value">{{ dateText(product) }}</time></template><span v-else>No publication timestamp supplied</span></p><h3><a :href="linkFor(product)">{{ product.name }}</a></h3><p class="record-details">{{ product.brand || 'Source listing' }} · {{ product.styleCount || 0 }} styles</p><p class="source-price">{{ priceFor(product) }}</p><p class="qc-summary">{{ qcSummary(product.qc) }}</p><a :href="linkFor(product)" class="record-action">Open product & QC <span aria-hidden="true">→</span></a></div>
+        <div class="update-copy"><p class="record-status"><span v-if="isPreview">Prepared for preview</span><template v-else-if="stampFor(product)">{{ stampFor(product).label }} <time :datetime="stampFor(product).value">{{ dateText(product) }}</time></template><span v-else>Awaiting publication confirmation</span></p><h3><a :href="linkFor(product)">{{ product.name }}</a></h3><p class="record-details">{{ product.brand || 'Source listing' }} · {{ product.styleCount || 0 }} styles</p><p class="source-price">{{ priceFor(product) }}</p><p class="qc-summary">{{ qcSummary(product.qc) }}</p><a :href="linkFor(product)" class="record-action">Open product & QC <span aria-hidden="true">→</span></a></div>
       </article>
     </div>
     <p v-if="!records.length" class="updates-note">No parent records are available in this snapshot.</p>

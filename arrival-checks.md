@@ -8,7 +8,7 @@ qcChecklist: true
 
 # Check size and defects before forwarding
 
-Product discovery and inspection are separate decisions. Start in our [on-site catalogue](/catalogue), open a style card and review its product file's supplied QC. For example, compare [pants in the $20–$30 item range](/catalogue?category=pants&budget=20-30). These are approximate source USD item prices, excluding shipping and taxes—not live quotes. Clear a filter if the preview has no matching style. Parent-level references inform your questions; your own-order warehouse QC supports the later forwarding decision.
+Product discovery and inspection are separate decisions. Start in our [on-site catalogue](/catalogue), open a style card and review its product file's supplied QC. For example, compare [pants in the $20–$30 item range](/catalogue?category=pants&budget=20-30). These are approximate source USD item prices, excluding shipping and taxes—not live quotes. Clear a filter if the available collection has no matching style. Parent-level references inform your questions; your own-order warehouse QC supports the later forwarding decision.
 
 ## Confirm the ordered item before judging fit
 

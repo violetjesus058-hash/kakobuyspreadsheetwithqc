@@ -18,6 +18,12 @@ const retryCount = reactive({});
 const viewer = ref(null);
 let browserReady = false;
 const isPreview = computed(() => snapshot.release?.mode === 'preview');
+const publicationAt = computed(() => {
+  const value = parent.value?.firstPublishedAt;
+  return typeof value === 'string' && Number.isFinite(Date.parse(value)) && (snapshot.release?.events || []).some(event => event.publishedAt === value && event.deployedAt === value && /^https:\/\/[a-f0-9]{8}\.kakobuyspreadsheetwithqc\.pages\.dev\/?$/.test(event.deploymentUrl || '') && event.productIds?.includes(parent.value.productId)) ? value : '';
+});
+const updatedAt = computed(() => typeof parent.value?.updatedAt === 'string' && Date.parse(parent.value.updatedAt) > Date.parse(publicationAt.value) ? parent.value.updatedAt : '');
+function dateText(value) { return new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeZone: 'Asia/Shanghai' }).format(new Date(value)); }
 const sourceImage = (image) => typeof image === 'string' ? image : image?.url || image?.src || image?.image || '';
 const listingImages = computed(() => {
   const card = selected.value;
@@ -140,6 +146,7 @@ watch(() => props.item, () => { selectedId.value = ''; activeImage.value = null;
         <div class="primary-actions"><button type="button" class="solid-action" @click="showQC">View parent QC <span aria-hidden="true">↓</span></button><a v-if="destination" :href="destination" target="_blank" rel="nofollow sponsored noopener noreferrer" class="outline-action">Buy Now on KakoBuy <span aria-hidden="true">↗</span></a></div>
         <p v-if="!destination" class="qc-warning">No validated KakoBuy destination is available. Buying is disabled; no substitute link has been created.</p>
         <dl class="source-details"><div><dt>Source sizes / this style</dt><dd>{{ sourceSizes || 'No size information supplied.' }}</dd></div><div v-if="sourceSizeNotes"><dt>Original size notes</dt><dd>{{ sourceSizeNotes }}</dd></div><div><dt>Source identity</dt><dd>Weidian {{ identity }}</dd></div><div><dt>QC scope</dt><dd>Parent product · {{ qcSummary(parent.qc) }}</dd></div></dl>
+        <dl v-if="!isPreview" class="source-details"><div><dt>First publication · Asia/Shanghai</dt><dd v-if="publicationAt"><time :datetime="publicationAt">{{ dateText(publicationAt) }}</time></dd><dd v-else>Awaiting publication confirmation.</dd></div><div v-if="updatedAt"><dt>Record updated · Asia/Shanghai</dt><dd><time :datetime="updatedAt">{{ dateText(updatedAt) }}</time></dd></div></dl>
         <p class="size-note">Size labels are source information, not a fit recommendation. No measurement or conversion has been invented. Check the listing and ask for relevant measurements of your own order.</p>
         <div class="before-buy"><h3>Before you go further</h3><ol><li>Match the source ID and selected style on the destination.</li><li>Keep listing views separate from parent QC references.</li><li>Confirm the current price, size, return terms and full order costs.</li></ol></div>
       </aside>

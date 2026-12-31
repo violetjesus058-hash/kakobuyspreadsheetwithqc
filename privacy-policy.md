@@ -21,7 +21,7 @@ QC checklists operate in the current page and are not sent to a server or saved 
 
 This site loads the 51.LA analytics script to help the operator understand visits and usage. The provider may receive browsing and technical request data, such as page URLs, referral information and browser or device details. URLs may include catalogue filters or product-reading context; do not enter personal or order information into search fields or URLs. Analytics does not give this site access to your KakoBuy account or orders.
 
-51.LA operates the external analytics service under its own policies. Browser privacy settings or content blockers may prevent the script from loading; the catalogue and QC features remain usable when it is blocked. No analytics dashboard results or verified visit counts are claimed by this preview.
+51.LA operates the external analytics service under its own policies. Browser privacy settings or content blockers may prevent the script from loading; the catalogue and QC features remain usable when it is blocked. No analytics dashboard results or verified visit counts are claimed by this site.
 
 ## Technical data and image requests
 
