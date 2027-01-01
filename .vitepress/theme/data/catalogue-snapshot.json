@@ -137,8 +137,8 @@
         "l2": "Tops",
         "l3": "Knit Sweaters"
       },
-      "firstPublishedAt": "2027-01-01T06:56:31.663Z",
-      "updatedAt": "2027-01-01T06:56:31.663Z",
+      "firstPublishedAt": "2027-01-01T06:57:14.000Z",
+      "updatedAt": "2027-01-01T06:57:14.000Z",
       "qc": {
         "status": "supplied",
         "images": [
@@ -354,8 +354,8 @@
         "l2": "Sets",
         "l3": "Hoodie Sets"
       },
-      "firstPublishedAt": "2027-01-01T06:56:31.663Z",
-      "updatedAt": "2027-01-01T06:56:31.663Z",
+      "firstPublishedAt": "2027-01-01T06:57:14.000Z",
+      "updatedAt": "2027-01-01T06:57:14.000Z",
       "qc": {
         "status": "supplied",
         "images": [
@@ -24713,13 +24713,15 @@
       },
       {
         "type": "release",
-        "publishedAt": "2027-01-01T06:56:31.663Z",
+        "publishedAt": "2027-01-01T06:57:14.000Z",
         "productIds": [
           "wd_7874021979",
           "wd_7876947558"
-        ]
+        ],
+        "deployedAt": "2027-01-01T06:57:14.000Z",
+        "deploymentUrl": "https://d761af72.kakobuyspreadsheetwithqc.pages.dev/"
       }
     ],
-    "latestPublishedAt": "2027-01-01T06:56:31.663Z"
+    "latestPublishedAt": "2027-01-01T06:57:14.000Z"
   }
 }
