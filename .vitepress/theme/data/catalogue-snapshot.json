@@ -6,8 +6,8 @@
     "model": "One card per original source style; all sibling styles share the exact parent KakoBuy link.",
     "priceNote": "Card prices: Weidian CNY starting price per style plus approximate USD at 1 USD = 7.25 CNY (use ≈, never =). The $ reference price in products[] is the unconfirmed source-sheet value",
     "linkNote": "Original owner-supplied Kakobuy URL, nested Weidian source and affcode preserved exactly.",
-    "productCount": 24,
-    "cardCount": 556
+    "productCount": 26,
+    "cardCount": 600
   },
   "siteConfig": {
     "siteId": "kakobuyspreadsheetwithqc",
@@ -104,6 +104,51 @@
         "scope": "parent",
         "sourceAudit": null,
         "sourceRow": null
+      }
+    },
+    {
+      "id": "wd_7874021979",
+      "weidianId": "7874021979",
+      "name": "Ralph Lauren ZIP Sweater",
+      "brand": "Ralph Lauren",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "referencePriceUsd": {
+        "from": 29.67,
+        "to": 29.67,
+        "currency": "USD",
+        "status": "unconfirmed"
+      },
+      "weidianPriceCny": {
+        "from": 216,
+        "usdApprox": 29.79,
+        "rate": "1 USD = 7.25 CNY"
+      },
+      "sourceUrl": "https://weidian.com/item.html?itemID=7874021979",
+      "primaryPlatform": "Kakobuy",
+      "primaryUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "styleCount": 9,
+      "productId": "wd_7874021979",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "firstPublishedAt": "2027-01-01T06:56:31.663Z",
+      "updatedAt": "2027-01-01T06:56:31.663Z",
+      "qc": {
+        "status": "supplied",
+        "images": [
+          "https://pub-6f79687d857b4bdabb0365db0b4dcddf.r2.dev/qc_image/20250418/01_01/taobao_750699018607_ArDNuT.jpg",
+          "https://pub-6f79687d857b4bdabb0365db0b4dcddf.r2.dev/qc_image/20250418/01_01/taobao_750699018607_bqRHdP.jpg",
+          "https://pub-6f79687d857b4bdabb0365db0b4dcddf.r2.dev/qc_image/20250418/01_01/taobao_750699018607_nm7moH.jpg"
+        ],
+        "scope": "parent",
+        "sourceAudit": "not-checked",
+        "sourceRow": 3
       }
     },
     {
@@ -276,6 +321,51 @@
         "scope": "parent",
         "sourceAudit": "not-checked",
         "sourceRow": 19
+      }
+    },
+    {
+      "id": "wd_7876947558",
+      "weidianId": "7876947558",
+      "name": "Syna World Tracksuit",
+      "brand": "Syna World",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "referencePriceUsd": {
+        "from": 16.32,
+        "to": 16.32,
+        "currency": "USD",
+        "status": "unconfirmed"
+      },
+      "weidianPriceCny": {
+        "from": 118.8,
+        "usdApprox": 16.39,
+        "rate": "1 USD = 7.25 CNY"
+      },
+      "sourceUrl": "https://weidian.com/item.html?itemID=7876947558",
+      "primaryPlatform": "Kakobuy",
+      "primaryUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "styleCount": 35,
+      "productId": "wd_7876947558",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "firstPublishedAt": "2027-01-01T06:56:31.663Z",
+      "updatedAt": "2027-01-01T06:56:31.663Z",
+      "qc": {
+        "status": "supplied",
+        "images": [
+          "https://pub-6f79687d857b4bdabb0365db0b4dcddf.r2.dev/qc_image/20250418/01_01/weidian_7326106881_EYGMuB.jpg",
+          "https://pub-6f79687d857b4bdabb0365db0b4dcddf.r2.dev/qc_image/20250418/01_01/weidian_7326106881_evg8NJ.jpg",
+          "https://pub-6f79687d857b4bdabb0365db0b4dcddf.r2.dev/qc_image/20250418/01_01/weidian_7326106881_2cJzu0.jpg"
+        ],
+        "scope": "parent",
+        "sourceAudit": "not-checked",
+        "sourceRow": 20
       }
     },
     {
@@ -2649,6 +2739,357 @@
       "sizes": "S / M / L / XL / 2XL",
       "stock": null,
       "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7877032318&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_ce56f813e16519238bbe",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 1",
+      "styleNo": 1,
+      "styleName": "1",
+      "image": "https://si.geilicdn.com/pcitem901816678625-20550000018c3e8af6a80a8133ca_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 264,
+          "to": 264
+        },
+        "usdApprox": {
+          "from": 36.41,
+          "to": 36.41
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥264.00 ≈ $36.41",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_b6c585530f2e465bfd3e",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 2",
+      "styleNo": 2,
+      "styleName": "2",
+      "image": "https://si.geilicdn.com/pcitem901816678625-29e40000018c3e8b0c640a8134f0_425_452.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 216,
+          "to": 216
+        },
+        "usdApprox": {
+          "from": 29.79,
+          "to": 29.79
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥216.00 ≈ $29.79",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_44f96bcadcdfd642d58e",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 3",
+      "styleNo": 3,
+      "styleName": "3",
+      "image": "https://si.geilicdn.com/pcitem901816678625-1df50000018c3e8b018b0a20e35c_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 264,
+          "to": 264
+        },
+        "usdApprox": {
+          "from": 36.41,
+          "to": 36.41
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥264.00 ≈ $36.41",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_fc7785c0c9280eb0ad0c",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 4",
+      "styleNo": 4,
+      "styleName": "4",
+      "image": "https://si.geilicdn.com/pcitem901816678625-22220000018c3e8b098c0a2313a2_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 264,
+          "to": 264
+        },
+        "usdApprox": {
+          "from": 36.41,
+          "to": 36.41
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥264.00 ≈ $36.41",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_8b826dffc750122cb079",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 5",
+      "styleNo": 5,
+      "styleName": "5",
+      "image": "https://si.geilicdn.com/pcitem901816678625-21820000018c3e8afe470a20e273_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 264,
+          "to": 264
+        },
+        "usdApprox": {
+          "from": 36.41,
+          "to": 36.41
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥264.00 ≈ $36.41",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_823924b3206ad11cb2e0",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 6",
+      "styleNo": 6,
+      "styleName": "6",
+      "image": "https://si.geilicdn.com/pcitem901816678625-23c70000018c3e8af3160a22d1c8_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 264,
+          "to": 264
+        },
+        "usdApprox": {
+          "from": 36.41,
+          "to": 36.41
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥264.00 ≈ $36.41",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_8853b9e6cb20ba3b33a7",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 7",
+      "styleNo": 7,
+      "styleName": "7",
+      "image": "https://si.geilicdn.com/pcitem901816678625-2af30000018c3e8aef9a0a20e672_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 264,
+          "to": 264
+        },
+        "usdApprox": {
+          "from": 36.41,
+          "to": 36.41
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥264.00 ≈ $36.41",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_0c57033d67e7c4474118",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 8",
+      "styleNo": 8,
+      "styleName": "8",
+      "image": "https://si.geilicdn.com/pcitem901816678625-257e0000018c3e8afaa80a231273_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 264,
+          "to": 264
+        },
+        "usdApprox": {
+          "from": 36.41,
+          "to": 36.41
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥264.00 ≈ $36.41",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "knitwear",
+        "l3": "Knit Sweaters"
+      },
+      "brand": "Ralph Lauren",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Tops",
+        "l3": "Knit Sweaters"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7874021979__style_763cf7a42543c8bf7edc",
+      "productId": "wd_7874021979",
+      "title": "Ralph Lauren ZIP Sweater – Style 9",
+      "styleNo": 9,
+      "styleName": "9",
+      "image": "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/pcitem901816678625-20e90000018c3e8b05920a22d246_1920_1920.jpg"
+      ],
+      "price": {
+        "cny": {
+          "from": 216,
+          "to": 216
+        },
+        "usdApprox": {
+          "from": 29.79,
+          "to": 29.79
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥216.00 ≈ $29.79",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "M / L / XL / XXL",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874021979&affcode=vxxss",
       "category": {
         "l1": "Apparel",
         "l2": "knitwear",
@@ -7491,6 +7932,1371 @@
         "l3": "Hoodie Sets"
       },
       "brand": "CDG",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_f37e189ab61f81f8b969",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 1",
+      "styleNo": 1,
+      "styleName": "1",
+      "image": "https://si.geilicdn.com/open1848188377-1848188377-11b300000193aae381020aa08290_1080_1347.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 226.8,
+          "to": 226.8
+        },
+        "usdApprox": {
+          "from": 31.28,
+          "to": 31.28
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥226.80 ≈ $31.28",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_2bd01f8a870d118fb437",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 2",
+      "styleNo": 2,
+      "styleName": "2",
+      "image": "https://si.geilicdn.com/open1848188377-1848188377-315400000193aae38d6b0aa0834c_1440_1440.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 226.8,
+          "to": 226.8
+        },
+        "usdApprox": {
+          "from": 31.28,
+          "to": 31.28
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥226.80 ≈ $31.28",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_86f5319c042c1a19c97d",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 3",
+      "styleNo": 3,
+      "styleName": "3",
+      "image": "https://si.geilicdn.com/open1848188377-1848188377-039400000193aae392860a239383_1440_1440.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 226.8,
+          "to": 226.8
+        },
+        "usdApprox": {
+          "from": 31.28,
+          "to": 31.28
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥226.80 ≈ $31.28",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_981e1e0291d5d55d7756",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 4",
+      "styleNo": 4,
+      "styleName": "4",
+      "image": "https://si.geilicdn.com/open1848188377-1848188377-276d00000193aae394400a210559_1080_1349.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 226.8,
+          "to": 226.8
+        },
+        "usdApprox": {
+          "from": 31.28,
+          "to": 31.28
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥226.80 ≈ $31.28",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_eb53d5532f62581410a1",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 5",
+      "styleNo": 5,
+      "styleName": "5",
+      "image": "https://si.geilicdn.com/open1848188377-1848188377-6b0e00000193aae3954f0a232357_1375_1719.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 226.8,
+          "to": 226.8
+        },
+        "usdApprox": {
+          "from": 31.28,
+          "to": 31.28
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥226.80 ≈ $31.28",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_47902804344e7aa859f0",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 6",
+      "styleNo": 6,
+      "styleName": "6",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-157800000193aaf39e230a8133b5_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 142.8,
+          "to": 142.8
+        },
+        "usdApprox": {
+          "from": 19.7,
+          "to": 19.7
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥142.80 ≈ $19.70",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_c2e6c8f3dde34f288af9",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 7",
+      "styleNo": 7,
+      "styleName": "7",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-1b8600000193aaf3a08e0a239383_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 142.8,
+          "to": 142.8
+        },
+        "usdApprox": {
+          "from": 19.7,
+          "to": 19.7
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥142.80 ≈ $19.70",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_d3cf49ac7fde1bf67d53",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 8",
+      "styleNo": 8,
+      "styleName": "8",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-02fb00000193aaf3a2df0a232357_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 142.8,
+          "to": 142.8
+        },
+        "usdApprox": {
+          "from": 19.7,
+          "to": 19.7
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥142.80 ≈ $19.70",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_ad55cd69b0a7925c5bad",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 9",
+      "styleNo": 9,
+      "styleName": "9",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-381800000193aaf3a4c20a210298_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 142.8,
+          "to": 142.8
+        },
+        "usdApprox": {
+          "from": 19.7,
+          "to": 19.7
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥142.80 ≈ $19.70",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_da0b379e26593a02319d",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 10",
+      "styleNo": 10,
+      "styleName": "10",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-2d0500000193aaf387c00a22d234_1100_1000.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 118.8,
+          "to": 118.8
+        },
+        "usdApprox": {
+          "from": 16.39,
+          "to": 16.39
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥118.80 ≈ $16.39",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_0202614899299f68ea83",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 11",
+      "styleNo": 11,
+      "styleName": "11",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-37ec00000193aaf38b150a210298_1680_1548.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 118.8,
+          "to": 118.8
+        },
+        "usdApprox": {
+          "from": 16.39,
+          "to": 16.39
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥118.80 ≈ $16.39",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_bc477563597fead6163f",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 12",
+      "styleNo": 12,
+      "styleName": "12",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-155a00000193aaf393560a8133b5_1440_1439.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 118.8,
+          "to": 118.8
+        },
+        "usdApprox": {
+          "from": 16.39,
+          "to": 16.39
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥118.80 ≈ $16.39",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_87a647313c512978d2da",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 13",
+      "styleNo": 13,
+      "styleName": "13",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-3f7100000193aaf39b680a210559_1440_1440.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 118.8,
+          "to": 118.8
+        },
+        "usdApprox": {
+          "from": 16.39,
+          "to": 16.39
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥118.80 ≈ $16.39",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_b757c68a3a10dc26b1f3",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 14",
+      "styleNo": 14,
+      "styleName": "14",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-380000000193aaf396d90a210298_1440_1440.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 118.8,
+          "to": 118.8
+        },
+        "usdApprox": {
+          "from": 16.39,
+          "to": 16.39
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥118.80 ≈ $16.39",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_6eb88fc082ccfa5704a7",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 15",
+      "styleNo": 15,
+      "styleName": "15",
+      "image": "https://si.geilicdn.com/open1848188377-1848188377-59e800000193aaeced660a8115b5_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 429.6,
+          "to": 429.6
+        },
+        "usdApprox": {
+          "from": 59.26,
+          "to": 59.26
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥429.60 ≈ $59.26",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_88226971106227b03cee",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 16",
+      "styleNo": 16,
+      "styleName": "16",
+      "image": "https://si.geilicdn.com/open1848188377-1848188377-132c00000193aaecee050a239383_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 429.6,
+          "to": 429.6
+        },
+        "usdApprox": {
+          "from": 59.26,
+          "to": 59.26
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥429.60 ≈ $59.26",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_a4d7bf13a353ec920d09",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 17",
+      "styleNo": 17,
+      "styleName": "17",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-158800000193aaf3a7230a8133b5_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 429.6,
+          "to": 429.6
+        },
+        "usdApprox": {
+          "from": 59.26,
+          "to": 59.26
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥429.60 ≈ $59.26",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_6f14ec104a61b8d3de64",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 18",
+      "styleNo": 18,
+      "styleName": "18",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-626400000193aaf3aa020a8115b5_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 429.6,
+          "to": 429.6
+        },
+        "usdApprox": {
+          "from": 59.26,
+          "to": 59.26
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥429.60 ≈ $59.26",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_10d66908fab5fadbbaec",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 19",
+      "styleNo": 19,
+      "styleName": "19",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-1b9e00000193aaf3ac870a239383_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 286.8,
+          "to": 286.8
+        },
+        "usdApprox": {
+          "from": 39.56,
+          "to": 39.56
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥286.80 ≈ $39.56",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_bbad46519b13d0f06389",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 20",
+      "styleNo": 20,
+      "styleName": "20",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-383000000193aaf3af150a210298_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 286.8,
+          "to": 286.8
+        },
+        "usdApprox": {
+          "from": 39.56,
+          "to": 39.56
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥286.80 ≈ $39.56",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_d7031b5e9102a133e1a6",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 21",
+      "styleNo": 21,
+      "styleName": "21",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-29ef00000193aaf3b1ea0aa08290_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 286.8,
+          "to": 286.8
+        },
+        "usdApprox": {
+          "from": 39.56,
+          "to": 39.56
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥286.80 ≈ $39.56",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_a51726ffe5364b96152e",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 22",
+      "styleNo": 22,
+      "styleName": "22",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-3f9f00000193aaf3b4c40a210559_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 286.8,
+          "to": 286.8
+        },
+        "usdApprox": {
+          "from": 39.56,
+          "to": 39.56
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥286.80 ≈ $39.56",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_c69ffd7d2e1aa48ea168",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 23",
+      "styleNo": 23,
+      "styleName": "23",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-032700000193aaf3b7df0a232357_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 138,
+          "to": 138
+        },
+        "usdApprox": {
+          "from": 19.03,
+          "to": 19.03
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥138.00 ≈ $19.03",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_eb91beafd3955aa21754",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 24",
+      "styleNo": 24,
+      "styleName": "24",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-384a00000193aaf3bad20a210298_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 138,
+          "to": 138
+        },
+        "usdApprox": {
+          "from": 19.03,
+          "to": 19.03
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥138.00 ≈ $19.03",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_89eff525e90ebf10c1b1",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 25",
+      "styleNo": 25,
+      "styleName": "25",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-2d6b00000193aaf3bd6b0a22d234_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 138,
+          "to": 138
+        },
+        "usdApprox": {
+          "from": 19.03,
+          "to": 19.03
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥138.00 ≈ $19.03",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_ebd1d32dccc702941e31",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 26",
+      "styleNo": 26,
+      "styleName": "26",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-2a0b00000193aaf3c0900aa08290_1276_1276.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 138,
+          "to": 138
+        },
+        "usdApprox": {
+          "from": 19.03,
+          "to": 19.03
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥138.00 ≈ $19.03",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_f3243c7947bbc91cd99a",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 27",
+      "styleNo": 27,
+      "styleName": "27",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-29af00000193aaf38f820aa08290_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 295.2,
+          "to": 295.2
+        },
+        "usdApprox": {
+          "from": 40.72,
+          "to": 40.72
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥295.20 ≈ $40.72",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_a801948d1eea0f0e77e8",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 28",
+      "styleNo": 28,
+      "styleName": "28",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-49aa00000193aaf3c2fc0aa0834c_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 295.2,
+          "to": 295.2
+        },
+        "usdApprox": {
+          "from": 40.72,
+          "to": 40.72
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥295.20 ≈ $40.72",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_ee0efdd40c925699fc24",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 29",
+      "styleNo": 29,
+      "styleName": "29",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-15c000000193aaf3c5420a8133b5_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 235.2,
+          "to": 235.2
+        },
+        "usdApprox": {
+          "from": 32.44,
+          "to": 32.44
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥235.20 ≈ $32.44",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_aabfdf0334636f514b8e",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – Style 30",
+      "styleNo": 30,
+      "styleName": "30",
+      "image": "https://si.geilicdn.com/open1692591749-1848188377-629a00000193aaf3c7c30a8115b5_800_800.jpg",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 235.2,
+          "to": 235.2
+        },
+        "usdApprox": {
+          "from": 32.44,
+          "to": 32.44
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥235.20 ≈ $32.44",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_f1e1496a368e4731a70f",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – style 1-9 size",
+      "styleNo": 31,
+      "styleName": "style 1-9 size",
+      "image": "https://si.geilicdn.com/pcitem901908374288-5c5400000193b50bf57f0a8133cc-unadjust_839_473.png",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 1198.8,
+          "to": 1198.8
+        },
+        "usdApprox": {
+          "from": 165.35,
+          "to": 165.35
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥1198.80 ≈ $165.35",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_e00f546d820e3f954ae1",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – style 10-11 size",
+      "styleNo": 32,
+      "styleName": "style 10-11 size",
+      "image": "https://si.geilicdn.com/pcitem901908374288-5a1200000193b50c37720a2102c5-unadjust_839_237.png",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 1198.8,
+          "to": 1198.8
+        },
+        "usdApprox": {
+          "from": 165.35,
+          "to": 165.35
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥1198.80 ≈ $165.35",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_0cfe3df5dbebf36546d3",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – style 12-14 size",
+      "styleNo": 33,
+      "styleName": "style 12-14 size",
+      "image": "https://si.geilicdn.com/pcitem901908374288-5f5d00000193b50c6abd0a811411-unadjust_839_237.png",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 1198.8,
+          "to": 1198.8
+        },
+        "usdApprox": {
+          "from": 165.35,
+          "to": 165.35
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥1198.80 ≈ $165.35",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_e90cbaeaa94715c52579",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – style 27-30 size",
+      "styleNo": 34,
+      "styleName": "style 27-30 size",
+      "image": "https://si.geilicdn.com/pcitem901908374288-499500000193b99f82e30a20e672-unadjust_839_473.png",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 1198.8,
+          "to": 1198.8
+        },
+        "usdApprox": {
+          "from": 165.35,
+          "to": 165.35
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥1198.80 ≈ $165.35",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
+      "sourceCategory": {
+        "l1": "Apparel",
+        "l2": "Sets",
+        "l3": "Hoodie Sets"
+      },
+      "qc": null
+    },
+    {
+      "cardId": "wd_7876947558__style_5b848771eb7d9f89e64d",
+      "productId": "wd_7876947558",
+      "title": "Syna World Tracksuit – style 15-26 size",
+      "styleNo": 35,
+      "styleName": "style 15-26 size",
+      "image": "https://si.geilicdn.com/pcitem901908374288-5aef00000193b519a2e90a20e672-unadjust_839_473.png",
+      "gallery": [
+        "https://si.geilicdn.com/open1831483949-1831483949-10b80000019bc650b7b00a8115c2-unadjust_679_679.png"
+      ],
+      "price": {
+        "cny": {
+          "from": 1198.8,
+          "to": 1198.8
+        },
+        "usdApprox": {
+          "from": 165.35,
+          "to": 165.35
+        },
+        "rate": "1 USD = 7.25 CNY",
+        "display": "¥1198.80 ≈ $165.35",
+        "basis": "Weidian starting price; USD is an approximate conversion, not a quote"
+      },
+      "sizes": "S50-60kg / M55-65kg / L60-70kg / XL75-85kg",
+      "stock": null,
+      "targetUrl": "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7876947558&affcode=vxxss",
+      "category": {
+        "l1": "Apparel",
+        "l2": "sets",
+        "l3": "Hoodie Sets"
+      },
+      "brand": "Syna World",
       "sourceCategory": {
         "l1": "Apparel",
         "l2": "Sets",
@@ -22869,9 +24675,9 @@
     "mode": "active",
     "timezone": "Asia/Shanghai",
     "dailyLimit": 2,
-    "parentCount": 24,
-    "styleCount": 556,
-    "pendingCount": 243,
+    "parentCount": 26,
+    "styleCount": 600,
+    "pendingCount": 241,
     "events": [
       {
         "type": "initial",
@@ -22904,8 +24710,16 @@
         ],
         "deployedAt": "2026-12-31T09:52:43.000Z",
         "deploymentUrl": "https://d1537a23.kakobuyspreadsheetwithqc.pages.dev/"
+      },
+      {
+        "type": "release",
+        "publishedAt": "2027-01-01T06:56:31.663Z",
+        "productIds": [
+          "wd_7874021979",
+          "wd_7876947558"
+        ]
       }
     ],
-    "latestPublishedAt": "2026-12-31T09:52:43.000Z"
+    "latestPublishedAt": "2027-01-01T06:56:31.663Z"
   }
 }
