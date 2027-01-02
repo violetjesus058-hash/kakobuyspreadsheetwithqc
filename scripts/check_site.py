@@ -327,6 +327,11 @@ def check_site(root=ROOT, now=None):
         for route in {'/', '/catalogue', '/about'}:
             check(latest_confirmed in docs[route].times, f'{route} missing latest real publication date')
     check('51.LA' in docs['/privacy-policy'].visible_text and 'block' in docs['/privacy-policy'].visible_text.lower(), 'Privacy must disclose third-party analytics and content blocking')
+    headers = (root / 'public/_headers').read_text()
+    script_src = next(d for d in headers.split(';') if d.strip().startswith('script-src ')).split()
+    connect_src = next(d for d in headers.split(';') if d.strip().startswith('connect-src ')).split()
+    check('https://sdk.51.la' in script_src, 'CSP script-src must allow sdk.51.la or the SDK is blocked in production')
+    check({'https://sdk.51.la', 'https://collect-v6.51.la'} <= set(connect_src), 'CSP connect-src must allow 51.LA collect endpoints')
 
     sitemap = ET.fromstring((dist / 'sitemap.xml').read_text())
     locations = [node.text for node in sitemap.iter() if node.tag.split('}')[-1] == 'loc']
