@@ -309,8 +309,8 @@
         "l2": "Tops",
         "l3": "Hoodies"
       },
-      "firstPublishedAt": "2027-01-02T06:18:46.328Z",
-      "updatedAt": "2027-01-02T06:18:46.328Z",
+      "firstPublishedAt": "2027-01-02T06:19:29.000Z",
+      "updatedAt": "2027-01-02T06:19:29.000Z",
       "qc": {
         "status": "withheld-mismatch",
         "images": [],
@@ -526,8 +526,8 @@
         "l2": "Sneakers",
         "l3": "Sneakers"
       },
-      "firstPublishedAt": "2027-01-02T06:18:46.328Z",
-      "updatedAt": "2027-01-02T06:18:46.328Z",
+      "firstPublishedAt": "2027-01-02T06:19:29.000Z",
+      "updatedAt": "2027-01-02T06:19:29.000Z",
       "qc": {
         "status": "supplied",
         "images": [
@@ -26993,13 +26993,15 @@
       },
       {
         "type": "release",
-        "publishedAt": "2027-01-02T06:18:46.328Z",
+        "publishedAt": "2027-01-02T06:19:29.000Z",
         "productIds": [
           "wd_7876993082",
           "wd_7874063629"
-        ]
+        ],
+        "deployedAt": "2027-01-02T06:19:29.000Z",
+        "deploymentUrl": "https://394b4fb1.kakobuyspreadsheetwithqc.pages.dev/"
       }
     ],
-    "latestPublishedAt": "2027-01-02T06:18:46.328Z"
+    "latestPublishedAt": "2027-01-02T06:19:29.000Z"
   }
 }

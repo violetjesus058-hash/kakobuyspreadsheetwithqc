@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 2,
+  "revision": 3,
   "mode": "active",
   "paused": false,
   "timezone": "Asia/Shanghai",
@@ -36,8 +36,6 @@
     "wd_7873989499"
   ],
   "pendingProductIds": [
-    "wd_7876993082",
-    "wd_7874063629",
     "wd_7877010732",
     "wd_7874014317",
     "wd_7877111610",
@@ -408,6 +406,16 @@
       "productId": "wd_7876947558",
       "firstPublishedAt": "2027-01-01T06:57:14.000Z",
       "updatedAt": "2027-01-01T06:57:14.000Z"
+    },
+    {
+      "productId": "wd_7876993082",
+      "firstPublishedAt": "2027-01-02T06:19:29.000Z",
+      "updatedAt": "2027-01-02T06:19:29.000Z"
+    },
+    {
+      "productId": "wd_7874063629",
+      "firstPublishedAt": "2027-01-02T06:19:29.000Z",
+      "updatedAt": "2027-01-02T06:19:29.000Z"
     }
   ],
   "events": [
@@ -481,6 +489,31 @@
         "deploymentId": "d761af72-dd8d-4d36-a195-7dc12e693012",
         "deploymentUrl": "https://d761af72.kakobuyspreadsheetwithqc.pages.dev/",
         "detailsUrl": "https://dash.cloudflare.com/?to=/7e0202fd21814b148c7e7c575b3f2c11/pages/view/kakobuyspreadsheetwithqc/d761af72-dd8d-4d36-a195-7dc12e693012"
+      }
+    },
+    {
+      "type": "release",
+      "publishedAt": "2027-01-02T06:19:29.000Z",
+      "productIds": [
+        "wd_7876993082",
+        "wd_7874063629"
+      ],
+      "deployedAt": "2027-01-02T06:19:29.000Z",
+      "deploymentUrl": "https://394b4fb1.kakobuyspreadsheetwithqc.pages.dev/",
+      "sourceSha": "23f6148906d2b6e724fba8b8404b23eed43eb3ce",
+      "deploymentProject": "kakobuyspreadsheetwithqc",
+      "candidateSha256": "6f4139cc1f046dadd0d89690d6f4b6a447a34aacded5ba80e7c7560f67b80f84",
+      "deploymentReceipt": {
+        "version": 1,
+        "sha": "23f6148906d2b6e724fba8b8404b23eed43eb3ce",
+        "repository": "violetjesus058-hash/kakobuyspreadsheetwithqc",
+        "project": "kakobuyspreadsheetwithqc",
+        "accountId": "7e0202fd21814b148c7e7c575b3f2c11",
+        "checkRunId": 164934429881,
+        "completedAt": "2027-01-02T06:19:29.000Z",
+        "deploymentId": "394b4fb1-013c-45a9-8640-d67e05b07d6b",
+        "deploymentUrl": "https://394b4fb1.kakobuyspreadsheetwithqc.pages.dev/",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7e0202fd21814b148c7e7c575b3f2c11/pages/view/kakobuyspreadsheetwithqc/394b4fb1-013c-45a9-8640-d67e05b07d6b"
       }
     }
   ]
